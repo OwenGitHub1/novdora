@@ -1,10 +1,10 @@
-# nav-man · navman
+# Novdora
 
 **私人、离线优先的网址导航与新标签页工作台。**
 
 把浏览器新标签页变成一个干净、快速、数据留在本机的导航页面：书签导入与迁移、无限层级分组、标签、离线即时搜索、一键收藏当前网页、批量打开、本地小工具，以及可选的云同步与多端访问。
 
-![nav-man 工作台](https://nav-man.owenonline.uk/lp/media/nav-man-app.webp)
+![Novdora 工作台](https://novdora.uk/lp/media/novdora-app.webp)
 
 > 本仓库只用于发布产品说明与各版本浏览器扩展安装包，**不包含源代码**。
 
@@ -12,42 +12,43 @@
 
 | 入口 | 地址 |
 |---|---|
-| Web 应用（新标签页 / 导航站） | https://nav-man.owenonline.uk/ |
-| 产品介绍页 | https://nav-man.owenonline.uk/lp/ |
-| 帮助文档 | https://nav-man.owenonline.uk/help/ |
-| 隐私政策 | https://nav-man.owenonline.uk/privacy/ |
-| 退款政策 | https://nav-man.owenonline.uk/refund/ |
-| 服务条款 | https://nav-man.owenonline.uk/terms/ |
-| 30 秒功能演示 | https://nav-man.owenonline.uk/lp/media/nav-man-demo.mp4 |
+| Web 应用（新标签页 / 导航站） | https://novdora.uk/ |
+| 产品介绍页 | https://novdora.uk/lp/ |
+| 帮助文档 | https://novdora.uk/help/ |
+| 隐私政策 | https://novdora.uk/privacy/ |
+| 退款政策 | https://novdora.uk/refund/ |
+| 服务条款 | https://novdora.uk/terms/ |
+| 30 秒功能演示 | https://novdora.uk/lp/media/novdora-demo.mp4 |
 
 ## 浏览器扩展下载
 
-最新版本：**v1.2.8** · 所有历史版本见 [Releases](https://github.com/OwenGitHub1/navman/releases)
+最新版本：**v1.2.9** · 所有历史版本见 [Releases](https://github.com/owenweimail/novdora/releases)
 
-| 浏览器 | 推荐安装 | 离线安装包（v1.2.8） |
+| 浏览器 | 推荐安装 | 离线安装包（v1.2.9） |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [nav-man-chrome-1.2.8.zip](https://github.com/OwenGitHub1/navman/releases/download/v1.2.8/nav-man-chrome-1.2.8.zip) |
-| Edge | [下载 Edge 扩展包](https://github.com/OwenGitHub1/navman/releases/download/v1.2.8/nav-man-edge-1.2.8.zip) | [nav-man-edge-1.2.8.zip](https://github.com/OwenGitHub1/navman/releases/download/v1.2.8/nav-man-edge-1.2.8.zip) |
-| Firefox | [下载 Firefox 扩展包](https://github.com/OwenGitHub1/navman/releases/download/v1.2.8/nav-man-firefox-1.2.8.zip) | [nav-man-firefox-1.2.8.zip](https://github.com/OwenGitHub1/navman/releases/download/v1.2.8/nav-man-firefox-1.2.8.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.9.zip](https://github.com/owenweimail/novdora/releases/download/v1.2.9/novdora-chrome-1.2.9.zip) |
+| Edge | [下载 Edge 扩展包](https://github.com/owenweimail/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) | [novdora-edge-1.2.9.zip](https://github.com/owenweimail/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) |
+| Firefox | [下载 Firefox 扩展包](https://github.com/owenweimail/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) | [novdora-firefox-1.2.9.zip](https://github.com/owenweimail/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) |
 
-> Chrome Web Store 的审核版本可能略滞后于 GitHub Releases；需要最新功能时请使用上表中的 v1.2.8 离线包或 Release 页面。
+> v1.2.9 为 Novdora 品牌更新包（nav-man 更名 Novdora，站点迁移至 novdora.uk）。
+> Chrome Web Store 的审核版本可能略滞后于 GitHub Releases；需要最新功能时请使用上表中的 v1.2.9 离线包或 Release 页面。
 > Edge Add-ons 与 Firefox AMO 商店上架流程尚未完成，当前请直接使用 GitHub Release 安装包；上架后会在本页更新商店链接。
 
 ### 安装离线包
 
 **Chrome / Edge**
 
-1. 下载并解压对应的 `nav-man-chrome-<version>.zip` 或 `nav-man-edge-<version>.zip`。
+1. 下载并解压对应的 `novdora-chrome-<version>.zip` 或 `novdora-edge-<version>.zip`。
 2. 打开 `chrome://extensions`（Edge 为 `edge://extensions`），开启「开发者模式 / Developer mode」。
 3. 点击「加载已解压的扩展程序 / Load unpacked」，选择解压后的目录。
-4. 打开一个新标签页，即进入 nav-man 导航页。
+4. 打开一个新标签页，即进入 Novdora 导航页。
 
 **Firefox（最低 Firefox 142）**
 
-1. 下载并解压 `nav-man-firefox-<version>.zip`。
+1. 下载并解压 `novdora-firefox-<version>.zip`。
 2. 打开 `about:debugging#/runtime/this-firefox`。
 3. 点击「临时载入附加组件 / Load Temporary Add-on」，选择解压目录中的 `manifest.json`。
-4. 新标签页即进入 nav-man 导航页。临时加载在 Firefox 重启后失效；长期使用需等待 AMO 签名版本（或使用 Firefox Developer Edition / Nightly 关闭签名强制）。
+4. 新标签页即进入 Novdora 导航页。临时加载在 Firefox 重启后失效；长期使用需等待 AMO 签名版本（或使用 Firefox Developer Edition / Nightly 关闭签名强制）。
 5. Firefox 包使用 MV3 事件页（`background.scripts`），最低版本 `142.0`；数据收集声明见下方「隐私与权限」。
 
 ### 版本记录
@@ -56,29 +57,30 @@
 
 | 版本 | 发布产物 | 主要变化 |
 |---|---|---|
-| [v1.2.8](https://github.com/OwenGitHub1/navman/releases/tag/v1.2.8) | Chrome / Edge / Firefox | 新增 Edge / Firefox 打包与安装支持；新增 Raindrop HTML/CSV、Pocket CSV、标准 HTML 迁移向导；标签系统与 `#标签` / `tag:` / 精确短语搜索增强；移动端 PWA `share_target` 与快速添加面板；死链检测新增 archive.org 存档入口；同步容量实测展示（10MB ≈ 171,800 条书签）；退款政策、服务条款与落地页真实截图/演示录屏 |
-| [v1.2.7](https://github.com/OwenGitHub1/navman/releases/tag/v1.2.7) | Chrome | 同步最新前端与会员/同步体验，商店合规维护 |
-| [v1.2.6](https://github.com/OwenGitHub1/navman/releases/tag/v1.2.6) | Chrome | 新增日语、韩语界面，共支持 10 种语言 |
-| [v1.2.5](https://github.com/OwenGitHub1/navman/releases/tag/v1.2.5) | Chrome | 会员三款主题包（鎏金 / 丝绒 / 白瓷） |
-| [v1.2.4](https://github.com/OwenGitHub1/navman/releases/tag/v1.2.4) | Chrome | 移除 `tabs` 权限，弹窗改用 `activeTab` 仅读取当前活动标签页；商店权限合规修复 |
-| [v1.2.3](https://github.com/OwenGitHub1/navman/releases/tag/v1.2.3) | Chrome | 权限直接调用与合规打包门禁；同步最新界面、工具市场、会员与自动同步 |
-| [v1.2.2](https://github.com/OwenGitHub1/navman/releases/tag/v1.2.2) | Chrome | 搜索未命中本地链接时使用浏览器默认搜索引擎（`chrome.search.query`），不写死搜索引擎 |
-| [v1.2.1](https://github.com/OwenGitHub1/navman/releases/tag/v1.2.1) | Chrome | 任意站点元数据抓取改为运行时按站点授权（`optional_host_permissions`）；扩展登录流程完善 |
-| [v1.1.0](https://github.com/OwenGitHub1/navman/releases/tag/v1.1.0) | Chrome | 新增工具栏弹窗快捷收藏与标签页分组能力 |
-| [v1.0.0](https://github.com/OwenGitHub1/navman/releases/tag/v1.0.0) | Chrome | 首个公开版本：新标签页导航工作台、嵌套分组、本地存储与基础搜索 |
+| [v1.2.9](https://github.com/owenweimail/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora 品牌更新**：nav-man 更名为 Novdora，扩展与站点迁移至 novdora.uk；Route 设计系统全站应用；落地页 editorial 改版；13 语言界面、订阅管理与账号删除；登录页重设计与 Turnstile 修复；设置页改进 |
+| [v1.2.8](https://github.com/owenweimail/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | 新增 Edge / Firefox 打包与安装支持；新增 Raindrop HTML/CSV、Pocket CSV、标准 HTML 迁移向导；标签系统与 `#标签` / `tag:` / 精确短语搜索增强；移动端 PWA `share_target` 与快速添加面板；死链检测新增 archive.org 存档入口；同步容量实测展示（10MB ≈ 171,800 条书签）；退款政策、服务条款与落地页真实截图/演示录屏 |
+| [v1.2.7](https://github.com/owenweimail/novdora/releases/tag/v1.2.7) | Chrome | 同步最新前端与会员/同步体验，商店合规维护 |
+| [v1.2.6](https://github.com/owenweimail/novdora/releases/tag/v1.2.6) | Chrome | 新增日语、韩语界面，共支持 10 种语言 |
+| [v1.2.5](https://github.com/owenweimail/novdora/releases/tag/v1.2.5) | Chrome | 会员三款主题包（鎏金 / 丝绒 / 白瓷） |
+| [v1.2.4](https://github.com/owenweimail/novdora/releases/tag/v1.2.4) | Chrome | 移除 `tabs` 权限，弹窗改用 `activeTab` 仅读取当前活动标签页；商店权限合规修复 |
+| [v1.2.3](https://github.com/owenweimail/novdora/releases/tag/v1.2.3) | Chrome | 权限直接调用与合规打包门禁；同步最新界面、工具市场、会员与自动同步 |
+| [v1.2.2](https://github.com/owenweimail/novdora/releases/tag/v1.2.2) | Chrome | 搜索未命中本地链接时使用浏览器默认搜索引擎（`chrome.search.query`），不写死搜索引擎 |
+| [v1.2.1](https://github.com/owenweimail/novdora/releases/tag/v1.2.1) | Chrome | 任意站点元数据抓取改为运行时按站点授权（`optional_host_permissions`）；扩展登录流程完善 |
+| [v1.1.0](https://github.com/owenweimail/novdora/releases/tag/v1.1.0) | Chrome | 新增工具栏弹窗快捷收藏与标签页分组能力 |
+| [v1.0.0](https://github.com/owenweimail/novdora/releases/tag/v1.0.0) | Chrome | 首个公开版本：新标签页导航工作台、嵌套分组、本地存储与基础搜索 |
 
 ## 功能
 
-- **新标签页工作台**：打开新标签页直接进入 nav-man，离线可用；支持工作台搜索、常用链接、分组与最近使用记录。
+- **新标签页工作台**：打开新标签页直接进入 Novdora，离线可用；支持工作台搜索、常用链接、分组与最近使用记录。
 - **书签迁移**：支持 Chrome / Firefox / Edge 导出的书签 HTML、Raindrop HTML / CSV、Pocket CSV 与标准 Netscape HTML；自动识别人工选择的来源，保留文件夹层级与标签，支持合并或独立根分组导入。
 - **分组与标签**：无限嵌套分组、拖拽整理、收藏、批量打开与批量模式；每个链接可添加标签，卡片直接展示 `#标签`，工作台可按标签一键筛选。
 - **搜索增强**：离线搜索标题、网址、分组与标签；支持 `#标签`、`tag:标签`、`tag:"多词标签"` 精确过滤与引号精确短语，多条件取交集。
 - **一键收藏**：点击工具栏图标弹出快捷收藏面板，预填当前活动标签页的标题、网址与图标，可更新已有收藏；只读取当前活动标签页，不枚举其他标签页。
-- **移动端保存**：PWA `share_target` 支持从系统分享菜单发送链接到 nav-man；移动端提供底部快速添加面板与悬浮「快速添加」按钮，支持粘贴剪贴板、分组与标签。
+- **移动端保存**：PWA `share_target` 支持从系统分享菜单发送链接到 Novdora；移动端提供底部快速添加面板与悬浮「快速添加」按钮，支持粘贴剪贴板、分组与标签。
 - **死链检测**：按域名探测失效链接，结果显示存活 / 失效 / 未知；每条失效链接可一键「在 archive.org 查找存档」，在 Wayback Machine 中查找历史快照。
 - **本地工具**：内置二维码生成、Base64 编解码等本地小工具，数据不上传。
-- **主题与语言**：浅色 / 深色 / 跟随系统，以及会员主题包；界面支持简体中文、繁體中文、English、Français、Deutsch、Español、Português、Русский、日本語、한국어。
-- **云同步与备份**：JSON 导出 / 恢复备份、WebDAV 同步；登录后可开启 NavMan Cloud 同步与最近 10 份云端历史版本。
+- **主题与语言**：浅色 / 深色 / 跟随系统，以及会员主题包；界面支持 English、简体中文、繁體中文、Español、Français、Deutsch、Português、Русский、العربية、Tiếng Việt、Bahasa Indonesia、日本語、한국어。
+- **云同步与备份**：JSON 导出 / 恢复备份、WebDAV 同步；登录后可开启 Novdora Cloud 同步与最近 10 份云端历史版本。
   - 同步容量实测（50,000 条混合书签样本，gzip 约 61 B/条）：**10MB ≈ 171,800 条书签**；免费档 100KB ≈ 1,677 条书签。实际可容纳数量随标题、网址、描述与标签长度浮动。
 - **可选会员**：免费核心功能永久可用；会员可解锁 10MB 云同步与历史版本、元数据代理、死链检测、无限在线工具与主题包（Creem 收款，支付完成后自动生效；首次购买 14 天退款，详见退款政策）。
 
@@ -95,23 +97,23 @@
   - 不申请 `tabs`、`history`、`bookmarks` 等宽泛权限，无内容脚本（`content_scripts`）。
 - **Firefox 数据收集声明**（`data_collection_permissions.required`）：
   - `authenticationInfo`：用户主动登录时通过 `auth.owenonline.uk` 进行 OIDC 登录与令牌校验所需的账号标识与令牌；
-  - `bookmarksInfo`：仅在用户主动登录并开启 NavMan Cloud 同步或 WebDAV 时上传压缩后的书签、分组、标签与设置状态；未登录或未同步时仅保存在本地。
+  - `bookmarksInfo`：仅在用户主动登录并开启 Novdora Cloud 同步或 WebDAV 时上传压缩后的书签、分组、标签与设置状态；未登录或未同步时仅保存在本地。
   - 不收集浏览历史、其他标签页、位置或广告标识。
 
 ## 反馈与支持
 
-- 问题反馈：本仓库 [Issues](https://github.com/OwenGitHub1/navman/issues)
+- 问题反馈：本仓库 [Issues](https://github.com/owenweimail/novdora/issues)
 - 联系邮箱：support@owenonline.uk
-- 版权与分发：本仓库仅包含说明文档与官方发布的扩展安装包；nav-man 源代码为私有维护，发布包请从本仓库 Releases 或官方商店下载。
+- 版权与分发：本仓库仅包含说明文档与官方发布的扩展安装包；Novdora 源代码为私有维护，发布包请从本仓库 Releases 或官方商店下载。
 
 ---
 
 ## English summary
 
-**nav-man** is a private, local-first start page and bookmark workspace that replaces your browser new tab with nested groups, tags, offline instant search, one-click quick save, bookmark migration (Chrome / Edge / Firefox HTML, Raindrop HTML/CSV, Pocket CSV), local tools, and optional encrypted cloud/WebDAV backup.
+**Novdora** is a private, local-first start page and bookmark workspace that replaces your browser new tab with nested groups, tags, offline instant search, one-click quick save, bookmark migration (Chrome / Edge / Firefox HTML, Raindrop HTML/CSV, Pocket CSV), local tools, and optional encrypted cloud/WebDAV backup.
 
-- Web app: https://nav-man.owenonline.uk/
-- Landing page: https://nav-man.owenonline.uk/lp/
+- Web app: https://novdora.uk/
+- Landing page: https://novdora.uk/lp/
 - Chrome Web Store: https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma
-- Edge / Firefox packages: available from [Releases](https://github.com/OwenGitHub1/navman/releases) (Edge Add-ons and Firefox AMO listings are pending; use the release ZIP with the sideload steps above).
+- Edge / Firefox packages: available from [Releases](https://github.com/owenweimail/novdora/releases) (Edge Add-ons and Firefox AMO listings are pending; use the release ZIP with the sideload steps above).
 - This repository is a release-only repository and contains no source code.
