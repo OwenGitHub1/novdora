@@ -1,0 +1,109 @@
+[English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
+
+# Novdora
+
+**私人、離線優先的網址導覽與新分頁工作台。**
+
+把瀏覽器新分頁變成乾淨、快速、資料留在本機的導覽頁面：書籤匯入與遷移、無限層級分組、標籤、離線即時搜尋、一鍵收藏當前網頁、批量開啟、本地小工具，以及可選的雲端同步與多裝置存取。
+
+![Novdora 工作台](https://novdora.uk/lp/media/novdora-app.webp)
+
+> 本儲存庫只用於發布產品說明與各版本瀏覽器擴充功能安裝包，**不包含原始碼**。
+
+## 線上頁面
+
+| 入口 | 網址 |
+|---|---|
+| Web 應用（新分頁 / 導覽） | https://novdora.uk/ |
+| 產品介紹頁 | https://novdora.uk/lp/ |
+| 說明文件 | https://novdora.uk/help/ |
+| 隱私政策 | https://novdora.uk/privacy/ |
+| 退款政策 | https://novdora.uk/refund/ |
+| 服務條款 | https://novdora.uk/terms/ |
+| 30 秒功能示範 | https://novdora.uk/lp/media/novdora-demo.mp4 |
+
+## 瀏覽器擴充功能下載
+
+最新版本：**v1.2.9** · 所有歷史版本見 [Releases](https://github.com/OwenGitHhub1/novdora/releases)
+
+| 瀏覽器 | 推薦安裝 | 離線安裝包（v1.2.9） |
+|---|---|---|
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-chrome-1.2.9.zip) |
+| Edge | [下載 Edge 擴充功能包](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) | [novdora-edge-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) |
+| Firefox | [下載 Firefox 擴充功能包](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) | [novdora-firefox-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) |
+
+> v1.2.9 為 Novdora 品牌更新包（nav-man 更名 Novdora，網站遷移至 novdora.uk）。
+> Chrome Web Store 的審核版本可能略落後於 GitHub Releases；需要最新功能時請使用上表中的 v1.2.9 離線包或 Release 頁面。
+> Edge Add-ons 與 Firefox AMO 商店上架流程尚未完成，目前請直接使用 GitHub Release 安裝包；上架後會在本頁更新商店連結。
+
+### 安裝離線包
+
+**Chrome / Edge**
+
+1. 下載並解壓對應的 `novdora-chrome-<version>.zip` 或 `novdora-edge-<version>.zip`。
+2. 開啟 `chrome://extensions`（Edge 為 `edge://extensions`），開啟「開發者模式 / Developer mode」。
+3. 點擊「載入已解壓縮的擴充功能 / Load unpacked」，選擇解壓縮後的目錄。
+4. 開一個新分頁，即進入 Novdora 導覽頁。
+
+**Firefox（最低 Firefox 142）**
+
+1. 下載並解壓 `novdora-firefox-<version>.zip`。
+2. 開啟 `about:debugging#/runtime/this-firefox`。
+3. 點擊「臨時載入附加元件 / Load Temporary Add-on」，選擇解壓縮目錄中的 `manifest.json`。
+4. 新分頁即進入 Novdora 導覽頁。臨時載入在 Firefox 重啟後失效；長期使用需等待 AMO 簽章版本（或使用 Firefox Developer Edition / Nightly 關閉簽章強制）。
+5. Firefox 包使用 MV3 事件頁（`background.scripts`），最低版本 `142.0`；資料收集聲明見下方「隱私與權限」。
+
+### 版本記錄
+
+完整產物與雜湊值見各自的 GitHub Release。v1.2.8 之前的發布包僅含 Chrome 版本；從 v1.2.8 起同時提供 Chrome / Edge / Firefox 三個平台。
+
+| 版本 | 發布產物 | 主要變化 |
+|---|---|---|
+| [v1.2.9](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora 品牌更新**：nav-man 更名 Novdora，擴充功能與網站遷移至 novdora.uk；Route 設計系統全站套用；首頁 editorial 改版；13 語言介面、訂閱管理與帳號刪除；登入頁重設計與 Turnstile 修復；設定頁改進 |
+| [v1.2.8](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | 新增 Edge / Firefox 打包與安裝支援；新增 Raindrop HTML/CSV、Pocket CSV、標準 HTML 遷移精靈；標籤系統與 `#標籤` / `tag:` / 精確短語搜尋增強；行動端 PWA `share_target` 與快速新增面板；死鏈偵測新增 archive.org 存檔入口；同步容量實測展示（10MB ≈ 171,800 條書籤）；退款政策、服務條款與首頁真實截圖/示範錄屏 |
+| [v1.2.7](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.7) | Chrome | 同步最新前端與會員/同步體驗，商店合規維護 |
+| [v1.2.6](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.6) | Chrome | 新增日文、韓文介面，共支援 10 種語言 |
+| [v1.2.5](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.5) | Chrome | 會員三款主題包（鎏金 / 絲絨 / 白瓷） |
+| [v1.2.4](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.4) | Chrome | 移除 `tabs` 權限，彈窗改用 `activeTab` 僅讀取當前作用中分頁；商店權限合規修復 |
+| [v1.2.3](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.3) | Chrome | 權限直接呼叫與合規打包門檻；同步最新介面、工具市場、會員與自動同步 |
+| [v1.2.2](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.2) | Chrome | 搜尋未命中本地連結時使用瀏覽器預設搜尋引擎（`chrome.search.query`），不寫死搜尋引擎 |
+| [v1.2.1](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.1) | Chrome | 任意網站元資料抓取改為執行期按網站授權（`optional_host_permissions`）；擴充功能登入流程完善 |
+| [v1.1.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.1.0) | Chrome | 新增工具欄彈窗快捷收藏與分頁群組能力 |
+| [v1.0.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.0.0) | Chrome | 第一個公開版本：新分頁導覽工作台、巢狀分組、本機儲存與基礎搜尋 |
+
+## 功能
+
+- **新分頁工作台**：開新分頁直接進入 Novdora，離線可用；支援工作台搜尋、常用連結、分組與最近使用記錄。
+- **書籤遷移**：支援 Chrome / Firefox / Edge 匯出的書籤 HTML、Raindrop HTML / CSV、Pocket CSV 與標準 Netscape HTML；自動識別所選來源，保留資料夾階層與標籤，支援合併或獨立根分組匯入。
+- **分組與標籤**：無限巢狀分組、拖曳整理、收藏、批量開啟與批量模式；每個連結可新增標籤，卡片直接展示 `#標籤`，工作台可按標籤一鍵篩選。
+- **搜尋增強**：離線搜尋標題、網址、分組與標籤；支援 `#標籤`、`tag:標籤`、`tag:"多詞標籤"` 精確過濾與引號精確短語，多條件取交集。
+- **一鍵收藏**：點擊工具欄圖示彈出快捷收藏面板，預填當前作用中分頁的標題、網址與圖示，可更新既有收藏；只讀取當前作用中分頁，不列舉其他分頁。
+- **行動端儲存**：PWA `share_target` 支援從系統分享選單發送連結到 Novdora；行動端提供底部快速新增面板與懸浮「快速新增」按鈕，支援貼上剪貼簿、分組與標籤。
+- **死鏈偵測**：按網域偵測失效連結，結果顯示存活 / 失效 / 未知；每條失效連結可一鍵「在 archive.org 尋找存檔」，在 Wayback Machine 中尋找歷史快照。
+- **本地工具**：內建 QR Code 產生器、Base64 編解碼等本地小工具，資料不上傳。
+- **主題與語言**：淺色 / 深色 / 跟隨系統，以及會員主題包；介面支援 English、简体中文、繁體中文、Español、Français、Deutsch、Português、Русский、العربية、Tiếng Việt、Bahasa Indonesia、日本語、한국어。
+- **雲端同步與備份**：JSON 匯出 / 還原備份、WebDAV 同步；登入後可開啟 Novdora Cloud 同步與最近 10 份雲端歷史版本。
+  - 同步容量實測（50,000 條混合書籤樣本，gzip 約 61 B/條）：**10MB ≈ 171,800 條書籤**；免費檔 100KB ≈ 1,677 條書籤。實際可容納數量隨標題、網址、描述與標籤長度浮動。
+- **可選會員**：免費核心功能永久可用；會員可解鎖 10MB 雲端同步與歷史版本、資料代理、死鏈偵測、無限線上工具與主題包（Creem 收款，付款完成後自動生效；首次購買 14 天退款，詳見退款政策）。
+
+## 隱私與權限
+
+- **本地優先**：核心資料（書籤、分組、標籤、設定）儲存在目前瀏覽器 / 擴充功能的本地儲存（IndexedDB）中；無廣告、無第三方分析 SDK。
+- **可選帳號**：僅當使用者主動登入、開啟雲端同步或設定 WebDAV 時，資料才會傳送到對應服務；可隨時登出、關閉同步、匯出 JSON 或刪除本地資料。
+- **擴充功能權限最小化**：
+  - `activeTab`：僅點擊工具欄圖示開啟彈窗時讀取當前作用中分頁，用於一鍵收藏；
+  - `clipboardRead` / `clipboardWrite`：僅在使用者點擊貼上 / 複製時讀寫剪貼簿；
+  - `search`：僅在工作台搜尋未命中本地連結時呼叫瀏覽器預設搜尋引擎，不寫死搜尋引擎、不修改預設搜尋設定；
+  - `host_permissions` 僅 `https://auth.owenonline.uk/*`，用於登入、雲端同步與資料代理；
+  - 目標網站詳情抓取透過 `optional_host_permissions` 在使用者點擊時按單一網站申請；
+  - 不申請 `tabs`、`history`、`bookmarks` 等寬泛權限，無內容指令碼（`content_scripts`）。
+- **Firefox 資料收集聲明**（`data_collection_permissions.required`）：
+  - `authenticationInfo`：使用者主動登入時透過 `auth.owenonline.uk` 進行 OIDC 登入與權杖驗證所需的帳號識別與權杖；
+  - `bookmarksInfo`：僅在使用者主動登入並開啟 Novdora Cloud 同步或 WebDAV 時上傳壓縮後的書籤、分組、標籤與設定狀態；未登入或未同步時僅儲存在本地。
+  - 不收集瀏覽歷史、其他分頁、位置或廣告識別碼。
+
+## 意見回饋與支援
+
+- 問題回饋：本儲存庫 [Issues](https://github.com/OwenGitHhub1/novdora/issues)
+- 聯絡信箱：support@owenonline.uk
+- 版權與散佈：本儲存庫僅包含說明文件與官方發布的擴充功能安裝包；Novdora 原始碼為私有維護，安裝包請從本儲存庫 Releases 或官方商店下載。
