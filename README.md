@@ -24,13 +24,13 @@ Turn every new tab into a clean, fast page that keeps your data on-device: bookm
 
 ## Browser extension downloads
 
-Latest version: **v1.2.10** · all past releases: [Releases](https://github.com//novdora/releases)
+Latest version: **v1.2.10** · all past releases: [Releases](https://github.com/OwenGitHub1/novdora/releases)
 
 | Browser | Recommended | Offline package (v1.2.10) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
-| Edge | [Download Edge package](https://github.com//novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
-| Firefox | [Download Firefox package](https://github.com//novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
+| Edge | [Download Edge package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
+| Firefox | [Download Firefox package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
 
 > v1.2.9 is the Novdora brand-update release (nav-man renamed to Novdora; the site moved to novdora.uk).
 > The Chrome Web Store review may lag behind GitHub Releases — use the v1.2.10 offline package above or the Releases page for the newest features.
@@ -59,18 +59,18 @@ Full artifacts live in each GitHub Release. Releases before v1.2.8 shipped Chrom
 
 | Version | Artifacts | Highlights |
 |---|---|---|
-| [v1.2.10](https://github.com//novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + desktop & mobile | **Explore page**: curated link collections by profession & interest (11 personas, 344 links, one-click save); **built-in blog** with multilingual articles; **native desktop & mobile clients** (macOS / Windows / Linux / Android); **AI organize & rename** with your own API key (OpenAI / DeepSeek / Gemini / custom); **workspace widgets & live weather** (member feature); calculator and expanded local tools; staggered card entrance animations and view-transition menu switches |
-| [v1.2.9](https://github.com//novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora brand update**: nav-man renamed to Novdora; extension and site moved to novdora.uk; Route design system applied site-wide; editorial landing-page redesign; 13-language UI, subscription management and account deletion; login-page redesign with Turnstile fix; settings improvements |
-| [v1.2.8](https://github.com//novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Edge / Firefox packaging and install support; Raindrop HTML/CSV, Pocket CSV and standard HTML migration wizard; tag system with `#tag` / `tag:` / exact-phrase search; mobile PWA `share_target` and quick-add panel; dead-link checker with archive.org lookup; measured sync capacity (10MB ≈ 171,800 bookmarks); refund policy, terms of service and real landing-page screenshots / demo video |
-| [v1.2.7](https://github.com//novdora/releases/tag/v1.2.7) | Chrome | Latest frontend with membership / sync experience; store-compliance maintenance |
-| [v1.2.6](https://github.com//novdora/releases/tag/v1.2.6) | Chrome | Japanese and Korean UI — 10 languages in total |
-| [v1.2.5](https://github.com//novdora/releases/tag/v1.2.5) | Chrome | Three member theme packs (Gilded / Velvet / Porcelain) |
-| [v1.2.4](https://github.com//novdora/releases/tag/v1.2.4) | Chrome | `tabs` permission removed; the popup uses `activeTab` to read only the active tab; store-permission compliance fix |
-| [v1.2.3](https://github.com//novdora/releases/tag/v1.2.3) | Chrome | Direct permission API calls and a compliance packaging gate; latest UI, tool marketplace, membership and auto sync |
-| [v1.2.2](https://github.com//novdora/releases/tag/v1.2.2) | Chrome | Search falls back to the browser's default engine (`chrome.search.query`) when local links miss — no hardcoded engine |
-| [v1.2.1](https://github.com//novdora/releases/tag/v1.2.1) | Chrome | Per-site metadata fetching moved to runtime per-site grants (`optional_host_permissions`); extension login flow improved |
-| [v1.1.0](https://github.com//novdora/releases/tag/v1.1.0) | Chrome | Toolbar-popup quick save and tab-group management |
-| [v1.0.0](https://github.com//novdora/releases/tag/v1.0.0) | Chrome | First public release: new-tab workspace, nested groups, local storage and basic search |
+| [v1.2.10](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + desktop & mobile | **Explore page**: curated link collections by profession & interest (11 personas, 344 links, one-click save); **built-in blog** with multilingual articles; **native desktop & mobile clients** (macOS / Windows / Linux / Android); **AI organize & rename** with your own API key (OpenAI / DeepSeek / Gemini / custom); **workspace widgets & live weather** (member feature); calculator and expanded local tools; staggered card entrance animations and view-transition menu switches |
+| [v1.2.9](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora brand update**: nav-man renamed to Novdora; extension and site moved to novdora.uk; Route design system applied site-wide; editorial landing-page redesign; 13-language UI, subscription management and account deletion; login-page redesign with Turnstile fix; settings improvements |
+| [v1.2.8](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Edge / Firefox packaging and install support; Raindrop HTML/CSV, Pocket CSV and standard HTML migration wizard; tag system with `#tag` / `tag:` / exact-phrase search; mobile PWA `share_target` and quick-add panel; dead-link checker with archive.org lookup; measured sync capacity (10MB ≈ 171,800 bookmarks); refund policy, terms of service and real landing-page screenshots / demo video |
+| [v1.2.7](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.7) | Chrome | Latest frontend with membership / sync experience; store-compliance maintenance |
+| [v1.2.6](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.6) | Chrome | Japanese and Korean UI — 10 languages in total |
+| [v1.2.5](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.5) | Chrome | Three member theme packs (Gilded / Velvet / Porcelain) |
+| [v1.2.4](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.4) | Chrome | `tabs` permission removed; the popup uses `activeTab` to read only the active tab; store-permission compliance fix |
+| [v1.2.3](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.3) | Chrome | Direct permission API calls and a compliance packaging gate; latest UI, tool marketplace, membership and auto sync |
+| [v1.2.2](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.2) | Chrome | Search falls back to the browser's default engine (`chrome.search.query`) when local links miss — no hardcoded engine |
+| [v1.2.1](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.1) | Chrome | Per-site metadata fetching moved to runtime per-site grants (`optional_host_permissions`); extension login flow improved |
+| [v1.1.0](https://github.com/OwenGitHub1/novdora/releases/tag/v1.1.0) | Chrome | Toolbar-popup quick save and tab-group management |
+| [v1.0.0](https://github.com/OwenGitHub1/novdora/releases/tag/v1.0.0) | Chrome | First public release: new-tab workspace, nested groups, local storage and basic search |
 
 ## Desktop & mobile apps
 
@@ -78,10 +78,10 @@ Native clients on the nsh runtime share the same store, themes and cloud sync as
 
 | Platform | Package |
 |---|---|
-| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
-| Windows | [Novdora-windows-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
-| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com//novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
-| Android | [Novdora-android-1.2.10.apk](https://github.com//novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
+| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
+| Windows | [Novdora-windows-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
+| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
+| Android | [Novdora-android-1.2.10.apk](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
 
 ## Features
 
@@ -120,6 +120,6 @@ Native clients on the nsh runtime share the same store, themes and cloud sync as
 
 ## Feedback & support
 
-- Issues: [Issues](https://github.com//novdora/issues)
+- Issues: [Issues](https://github.com/OwenGitHub1/novdora/issues)
 - Email: support@owenonline.uk
 - Licensing & distribution: this repository holds only the overview and the officially published extension packages; Novdora's source is maintained privately — download the packages from this repo's Releases or the official stores.

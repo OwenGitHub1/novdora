@@ -24,13 +24,13 @@ Transformez chaque nouvel onglet en une page de signets propre et rapide qui gar
 
 ## Téléchargements de l'extension
 
-Dernière version : **v1.2.10** · toutes les versions précédentes : [Releases](https://github.com//novdora/releases)
+Dernière version : **v1.2.10** · toutes les versions précédentes : [Releases](https://github.com/OwenGitHub1/novdora/releases)
 
 | Navigateur | Recommandé | Paquet hors ligne (v1.2.10) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
-| Edge | [Télécharger le paquet Edge](https://github.com//novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
-| Firefox | [Télécharger le paquet Firefox](https://github.com//novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
+| Edge | [Télécharger le paquet Edge](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
+| Firefox | [Télécharger le paquet Firefox](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
 
 > v1.2.9 est la mise à jour de marque Novdora (nav-man devient Novdora ; le site a migré vers novdora.uk).
 > La revue du Chrome Web Store peut prendre du retard sur GitHub Releases — utilisez le paquet hors ligne v1.2.10 ci-dessus ou la page Releases pour les fonctions les plus récentes.
@@ -59,18 +59,18 @@ Les artefacts complets se trouvent dans chaque GitHub Release. Les versions ant�
 
 | Version | Artefacts | Nouveautés |
 |---|---|---|
-| [v1.2.10](https://github.com//novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + bureau et mobile | **Page Explore** : collections curatées par métier et intérêt (11 personas, 344 liens, enregistrement en un clic) ; **blog intégré** multilingue ; **clients natifs bureau et mobile** (macOS / Windows / Linux / Android) ; **organisation et renommage par IA** avec votre propre clé API ; **widgets et météo du workspace** (fonction membre) ; calculatrice et outils locaux étendus ; animations d'entrée échelonnées et transitions de menu |
-| [v1.2.9](https://github.com//novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Mise à jour de marque Novdora** : nav-man devient Novdora ; l'extension et le site passent sur novdora.uk ; système de design Route sur tout le site ; refonte éditoriale de la landing ; interface en 13 langues, gestion des abonnements et suppression de compte ; refonte de la page de connexion avec correctif Turnstile ; améliorations des réglages |
-| [v1.2.8](https://github.com//novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Empaquetage et installation Edge / Firefox ; assistant de migration Raindrop HTML/CSV, Pocket CSV et HTML standard ; système d'étiquettes avec recherche `#étiquette` / `tag:` / phrase exacte ; `share_target` PWA mobile et panneau d'ajout rapide ; détection des liens morts avec recherche archive.org ; capacité de synchronisation mesurée (10 Mo ≈ 171 800 signets) ; politique de remboursement, conditions et captures / démo réelles de la landing |
-| [v1.2.7](https://github.com//novdora/releases/tag/v1.2.7) | Chrome | Frontend à jour avec abonnement / synchronisation ; maintenance de conformité boutique |
-| [v1.2.6](https://github.com//novdora/releases/tag/v1.2.6) | Chrome | Interface en japonais et coréen — 10 langues au total |
-| [v1.2.5](https://github.com//novdora/releases/tag/v1.2.5) | Chrome | Trois packs de thèmes membres (Doré / Velours / Porcelaine) |
-| [v1.2.4](https://github.com//novdora/releases/tag/v1.2.4) | Chrome | Permission `tabs` supprimée ; la popup utilise `activeTab` pour lire uniquement l'onglet actif ; correctif de conformité des permissions |
-| [v1.2.3](https://github.com//novdora/releases/tag/v1.2.3) | Chrome | Appels d'API de permission directs et porte de conformité d'empaquetage ; dernière interface, marché d'outils, abonnement et synchro auto |
-| [v1.2.2](https://github.com//novdora/releases/tag/v1.2.2) | Chrome | La recherche utilise le moteur par défaut du navigateur (`chrome.search.query`) quand les liens locaux échouent — aucun moteur figé |
-| [v1.2.1](https://github.com//novdora/releases/tag/v1.2.1) | Chrome | Récupération des métadonnées par site en concessions à l'exécution (`optional_host_permissions`) ; flux de connexion amélioré |
-| [v1.1.0](https://github.com//novdora/releases/tag/v1.1.0) | Chrome | Enregistrement rapide depuis la popup de la barre d'outils et gestion des groupes d'onglets |
-| [v1.0.0](https://github.com//novdora/releases/tag/v1.0.0) | Chrome | Première version publique : espace de travail de nouvel onglet, groupes imbriqués, stockage local et recherche de base |
+| [v1.2.10](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + bureau et mobile | **Page Explore** : collections curatées par métier et intérêt (11 personas, 344 liens, enregistrement en un clic) ; **blog intégré** multilingue ; **clients natifs bureau et mobile** (macOS / Windows / Linux / Android) ; **organisation et renommage par IA** avec votre propre clé API ; **widgets et météo du workspace** (fonction membre) ; calculatrice et outils locaux étendus ; animations d'entrée échelonnées et transitions de menu |
+| [v1.2.9](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Mise à jour de marque Novdora** : nav-man devient Novdora ; l'extension et le site passent sur novdora.uk ; système de design Route sur tout le site ; refonte éditoriale de la landing ; interface en 13 langues, gestion des abonnements et suppression de compte ; refonte de la page de connexion avec correctif Turnstile ; améliorations des réglages |
+| [v1.2.8](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Empaquetage et installation Edge / Firefox ; assistant de migration Raindrop HTML/CSV, Pocket CSV et HTML standard ; système d'étiquettes avec recherche `#étiquette` / `tag:` / phrase exacte ; `share_target` PWA mobile et panneau d'ajout rapide ; détection des liens morts avec recherche archive.org ; capacité de synchronisation mesurée (10 Mo ≈ 171 800 signets) ; politique de remboursement, conditions et captures / démo réelles de la landing |
+| [v1.2.7](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.7) | Chrome | Frontend à jour avec abonnement / synchronisation ; maintenance de conformité boutique |
+| [v1.2.6](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.6) | Chrome | Interface en japonais et coréen — 10 langues au total |
+| [v1.2.5](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.5) | Chrome | Trois packs de thèmes membres (Doré / Velours / Porcelaine) |
+| [v1.2.4](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.4) | Chrome | Permission `tabs` supprimée ; la popup utilise `activeTab` pour lire uniquement l'onglet actif ; correctif de conformité des permissions |
+| [v1.2.3](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.3) | Chrome | Appels d'API de permission directs et porte de conformité d'empaquetage ; dernière interface, marché d'outils, abonnement et synchro auto |
+| [v1.2.2](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.2) | Chrome | La recherche utilise le moteur par défaut du navigateur (`chrome.search.query`) quand les liens locaux échouent — aucun moteur figé |
+| [v1.2.1](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.1) | Chrome | Récupération des métadonnées par site en concessions à l'exécution (`optional_host_permissions`) ; flux de connexion amélioré |
+| [v1.1.0](https://github.com/OwenGitHub1/novdora/releases/tag/v1.1.0) | Chrome | Enregistrement rapide depuis la popup de la barre d'outils et gestion des groupes d'onglets |
+| [v1.0.0](https://github.com/OwenGitHub1/novdora/releases/tag/v1.0.0) | Chrome | Première version publique : espace de travail de nouvel onglet, groupes imbriqués, stockage local et recherche de base |
 
 ## Apps bureau et mobile
 
@@ -78,10 +78,10 @@ Clients natifs sur runtime nsh partageant stockage, thèmes et synchro cloud ave
 
 | Plateforme | Paquet |
 |---|---|
-| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
-| Windows | [Novdora-windows-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
-| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com//novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
-| Android | [Novdora-android-1.2.10.apk](https://github.com//novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
+| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
+| Windows | [Novdora-windows-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
+| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
+| Android | [Novdora-android-1.2.10.apk](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
 
 ## Fonctionnalités
 
@@ -120,6 +120,6 @@ Clients natifs sur runtime nsh partageant stockage, thèmes et synchro cloud ave
 
 ## Retours et support
 
-- Problèmes : [Issues](https://github.com//novdora/issues)
+- Problèmes : [Issues](https://github.com/OwenGitHub1/novdora/issues)
 - Courriel : support@owenonline.uk
 - Licence et distribution : ce dépôt ne contient que la présentation et les paquets officiels ; le code de Novdora est maintenu en privé — téléchargez les paquets depuis Releases ou les boutiques officielles.
