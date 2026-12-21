@@ -24,16 +24,16 @@ Verwandle jeden neuen Tab in eine aufgeräumte, schnelle Lesezeichen-Seite, die 
 
 ## Erweiterungs-Downloads
 
-Neueste Version: **v1.2.9** · alle älteren Versionen: [Releases](https://github.com/OwenGitHhub1/novdora/releases)
+Neueste Version: **v1.2.10** · alle älteren Versionen: [Releases](https://github.com/OwenGitHhub1/novdora/releases)
 
-| Browser | Empfohlen | Offline-Paket (v1.2.9) |
+| Browser | Empfohlen | Offline-Paket (v1.2.10) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-chrome-1.2.9.zip) |
-| Edge | [Edge-Paket herunterladen](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) | [novdora-edge-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) |
-| Firefox | [Firefox-Paket herunterladen](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) | [novdora-firefox-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
+| Edge | [Edge-Paket herunterladen](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
+| Firefox | [Firefox-Paket herunterladen](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
 
 > v1.2.9 ist das Novdora-Markenupdate (nav-man wird Novdora; die Seite ist auf novdora.uk umgezogen).
-> Die Chrome-Web-Store-Prüfung kann hinter GitHub Releases zurückliegen — für die neuesten Funktionen nutze das v1.2.9-Offline-Paket oder die Releases-Seite.
+> Die Chrome-Web-Store-Prüfung kann hinter GitHub Releases zurückliegen — für die neuesten Funktionen nutze das v1.2.10-Offline-Paket oder die Releases-Seite.
 > Edge Add-ons und Firefox AMO sind noch nicht gelistet; nutze vorerst die GitHub-Release-Pakete — die Store-Links werden hier ergänzt, sobald sie live sind.
 
 ### Das Offline-Paket installieren
@@ -59,6 +59,7 @@ Komplette Artefakte liegen in jedem GitHub Release. Releases vor v1.2.8 enthielt
 
 | Version | Artefakte | Änderungen |
 |---|---|---|
+| [v1.2.10](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + Desktop & Mobile | **Explore-Seite**: kuratierte Sammlungen nach Beruf & Interesse (11 Personas, 344 Links, Klick-Speichern); **eingebautes Blog** (mehrsprachige Artikel); **native Desktop- & Mobile-Clients** (macOS / Windows / Linux / Android); **KI-Organisieren & Umbenennen** mit eigenem API-Key; **Widgets & Live-Wetter** (Mitgliedsfunktion); Taschenrechner und erweiterte lokale Tools; gestaffelte Karten-Animationen und View-Transition-Menüwechsel |
 | [v1.2.9](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora-Markenupdate**: nav-man wird Novdora; Erweiterung und Seite ziehen auf novdora.uk um; Route-Design-System sitzeweit; redaktionelle Landingpage-Neugestaltung; UI in 13 Sprachen, Abo-Verwaltung und Kontolöschung; Login-Neugestaltung mit Turnstile-Fix; Verbesserungen an den Einstellungen |
 | [v1.2.8](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Edge-/Firefox-Paketierung und -Installation; Raindrop-HTML/CSV-, Pocket-CSV- und Standard-HTML-Migrationsassistent; Tag-System mit `#Tag`- / `tag:`- / exakter-Phrase-Suche; mobile PWA `share_target` und Schnell-Hinzufügen-Panel; Toter-Link-Prüfer mit archive.org-Suche; gemessene Sync-Kapazität (10MB ≈ 171.800 Lesezeichen); Rückerstattungsrichtlinie, AGB und echte Landingpage-Screenshots / -Demo |
 | [v1.2.7](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.7) | Chrome | Neuestes Frontend mit Mitgliedschaft / Sync; Store-Compliance-Pflege |
@@ -71,6 +72,17 @@ Komplette Artefakte liegen in jedem GitHub Release. Releases vor v1.2.8 enthielt
 | [v1.1.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.1.0) | Chrome | Schnellspeichern aus der Toolbar-Popup und Tab-Gruppen-Verwaltung |
 | [v1.0.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.0.0) | Chrome | Erste öffentliche Version: New-Tab-Arbeitsbereich, verschachtelte Gruppen, lokaler Speicher und Basis-Suche |
 
+## Desktop- & Mobile-Apps
+
+Native Clients auf nsh-Runtime teilen Speicher, Themes und Cloud-Sync mit der Web-App.
+
+| Plattform | Paket |
+|---|---|
+| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
+| Windows | [Novdora-windows-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
+| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
+| Android | [Novdora-android-1.2.10.apk](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
+
 ## Funktionen
 
 - **New-Tab-Arbeitsbereich**: ein neuer Tab öffnet Novdora direkt, offline-fähig; Suche im Arbeitsbereich, Link-Schnellzugriffe, Gruppen und zuletzt benutzt.
@@ -81,6 +93,10 @@ Komplette Artefakte liegen in jedem GitHub Release. Releases vor v1.2.8 enthielt
 - **Mobil speichern**: PWA `share_target` nimmt Links aus dem System-Share-Menü an; unteres Schnell-Hinzufügen-Panel und schwebender Button mit Zwischenablage-Einfügen, Gruppen und Tags.
 - **Toter-Link-Prüfer**: prüft pro Domain und meldet lebt / tot / unbekannt; jeder tote Link bietet «In archive.org suchen» in der Wayback Machine.
 - **Lokale Tools**: QR-Code-Generator, Base64-Encoding/Dekodierung und mehr — Daten verlassen das Gerät nie.
+- **Explore**: kuratierte Link-Sammlungen nach Beruf und Interesse — Entwickler, Design, KI, Spiele, Forschung & Studium, Produkt & Ops, Schreiben & Creator, Daten & Finanzen, Recht, Content-Creator, Life & Entertainment; Links jeder Sammlung per Klick in die Bibliothek.
+- **Blog**: eingebautes, mehrsprachiges Blog — Produktnotizen und Link-Sammlungen (Podcast-Empfehlungen, Bioinformatik-Tools, Segmentierungs-Paper-Zusammenfassungen).
+- **Native Apps**: Desktop- & Mobile-Clients (macOS, Windows, Linux, Android) auf nsh-Runtime; teilen Speicher, Themes und Cloud-Sync mit der Web-App.
+- **KI-Organisieren & Umbenennen**: Gruppenvorschläge und Titel-Bereinigung mit dem eigenen API-Key (OpenAI, DeepSeek, Gemini oder beliebiger OpenAI-kompatibler Endpunkt); Anfragen gehen nur an den konfigurierten Anbieter.
 - **Themes & Sprachen**: hell / dunkel / system, plus Mitgliedschafts-Theme-Packs; die UI unterstützt English, 简体中文, 繁體中文, Español, Français, Deutsch, Português, Русский, العربية, Tiếng Việt, Bahasa Indonesia, 日本語, 한국어.
 - **Cloud-Sync & Sicherungen**: JSON-Export/-Restore und WebDAV; anmelden für Novdora Cloud und die letzten 10 Cloud-Versionen.
   - Gemessene Sync-Kapazität (50.000 gemischte Lesezeichen, ~61 B/Eintrag gzip): **10MB ≈ 171.800 Lesezeichen**; Gratis-Stufe 100KB ≈ 1.677. Richtwerte schwanken mit Titel-, URL-, Beschreibungs- und Tag-Längen.

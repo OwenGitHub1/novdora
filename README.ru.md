@@ -24,16 +24,16 @@
 
 ## Загрузки расширения
 
-Последняя версия: **v1.2.9** · все предыдущие релизы: [Releases](https://github.com/OwenGitHhub1/novdora/releases)
+Последняя версия: **v1.2.10** · все предыдущие релизы: [Releases](https://github.com/OwenGitHhub1/novdora/releases)
 
-| Браузер | Рекомендуется | Офлайн-пакет (v1.2.9) |
+| Браузер | Рекомендуется | Офлайн-пакет (v1.2.10) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-chrome-1.2.9.zip) |
-| Edge | [Скачать пакет Edge](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) | [novdora-edge-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) |
-| Firefox | [Скачать пакет Firefox](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) | [novdora-firefox-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
+| Edge | [Скачать пакет Edge](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
+| Firefox | [Скачать пакет Firefox](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
 
 > v1.2.9 — обновление бренда Novdora (nav-man переименован в Novdora; сайт переехал на novdora.uk).
-> Проверка в Chrome Web Store может отставать от GitHub Releases — для новейших функций используйте офлайн-пакет v1.2.9 или страницу Releases.
+> Проверка в Chrome Web Store может отставать от GitHub Releases — для новейших функций используйте офлайн-пакет v1.2.10 или страницу Releases.
 > Магазин Edge Add-ons и Firefox AMO ещё не активны; пока используйте пакеты из GitHub Release — ссылки на магазины появятся здесь после публикации.
 
 ### Установка офлайн-пакета
@@ -59,6 +59,7 @@
 
 | Версия | Артефакты | Изменения |
 |---|---|---|
+| [v1.2.10](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + десктоп и мобильные | **Страница Explore**: курируемые подборки по профессии и интересам (11 персон, 344 ссылки, сохранение в один клик); **встроенный блог** (многоязычные статьи); **нативные десктопные и мобильные клиенты** (macOS / Windows / Linux / Android); **ИИ-сортировка и переименование** с собственным API-ключом; **виджеты и погода** (функция участника); калькулятор и расширенные локальные инструменты; ступенчатые анимации карточек и переходы меню |
 | [v1.2.9](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Обновление бренда Novdora**: nav-man переименован в Novdora; расширение и сайт переехали на novdora.uk; дизайн-система Route на всём сайте; редакционный редизайн лендинга; интерфейс на 13 языках, управление подпиской и удаление аккаунта; редизайн страницы входа с исправлением Turnstile; улучшения настроек |
 | [v1.2.8](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Пакеты и установка для Edge / Firefox; мастер миграции Raindrop HTML/CSV, Pocket CSV и стандартного HTML; система тегов с поиском `#тег` / `tag:` / точной фразой; мобильный PWA `share_target` и панель быстрого добавления; проверка битых ссылок с поиском в archive.org; измеренная ёмкость синхронизации (10МБ ≈ 171 800 закладок); политика возвратов, условия и реальные скриншоты / демо лендинга |
 | [v1.2.7](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.7) | Chrome | Актуальный фронтенд с подпиской / синхронизацией; обслуживание соответствия требованиям магазина |
@@ -81,6 +82,10 @@
 - **Сохранение с телефона**: PWA `share_target` принимает ссылки из системного меню «Поделиться»; нижняя панель быстрого добавления и плавающая кнопка с вставкой из буфера, группами и тегами.
 - **Проверка битых ссылок**: опрашивает по домену и сообщает живая / битая / неизвестно; у каждой битой ссылки — «Найти в archive.org» в Wayback Machine.
 - **Локальные инструменты**: генератор QR-кодов, кодирование Base64 и другое — данные не покидают устройство.
+- **Explore**: курируемые подборки ссылок по профессии и интересам — разработчики, дизайн, ИИ, игры, исследования и учёба, продукт и операции, тексты и создание, данные и финансы, юриспруденция, авторы контента, жизнь и развлечения; сохраняйте ссылки любой подборки в один клик.
+- **Блог**: встроенный многоязычный блог — заметки о продукте и подборки ссылок (рекомендованные подкасты, инструменты биоинформатики, обзоры статей о сегментации).
+- **Нативные приложения**: десктопные и мобильные клиенты (macOS, Windows, Linux, Android) на рантайме nsh; общие хранилище, темы и облачная синхронизация с вебом.
+- **ИИ-сортировка и переименование**: предлагает группы и чистит заголовки с вашим API-ключом (OpenAI, DeepSeek, Gemini или любой OpenAI-совместимый эндпоинт); запросы уходят только к указанному провайдеру.
 - **Темы и языки**: светлая / тёмная / системная, плюс наборы тем для участников; интерфейс поддерживает English, 简体中文, 繁體中文, Español, Français, Deutsch, Português, Русский, العربية, Tiếng Việt, Bahasa Indonesia, 日本語, 한국어.
 - **Синхронизация и резервные копии**: экспорт / восстановление JSON и WebDAV; войдите, чтобы включить Novdora Cloud и последние 10 версий в облаке.
   - Измеренная ёмкость (50 000 смешанных закладок, ~61 Б/запись gzip): **10МБ ≈ 171 800 закладок**; бесплатный уровень 100КБ ≈ 1 677. Реальные цифры зависят от длины заголовков, URL, описаний и тегов.

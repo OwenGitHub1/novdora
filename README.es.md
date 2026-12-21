@@ -24,16 +24,16 @@ Convierte cada nueva pestaña en una página de marcadores limpia y rápida que 
 
 ## Descargas de la extensión
 
-Última versión: **v1.2.9** · todas las versiones anteriores: [Releases](https://github.com/OwenGitHhub1/novdora/releases)
+Última versión: **v1.2.10** · todas las versiones anteriores: [Releases](https://github.com/OwenGitHhub1/novdora/releases)
 
-| Navegador | Recomendado | Paquete sin conexión (v1.2.9) |
+| Navegador | Recomendado | Paquete sin conexión (v1.2.10) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-chrome-1.2.9.zip) |
-| Edge | [Descargar paquete Edge](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) | [novdora-edge-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) |
-| Firefox | [Descargar paquete Firefox](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) | [novdora-firefox-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
+| Edge | [Descargar paquete Edge](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
+| Firefox | [Descargar paquete Firefox](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
 
 > v1.2.9 es la actualización de marca Novdora (nav-man pasa a llamarse Novdora; el sitio se mudó a novdora.uk).
-> La revisión de Chrome Web Store puede ir por detrás de GitHub Releases; usa el paquete sin conexión v1.2.9 de la tabla o la página Releases para las funciones más nuevas.
+> La revisión de Chrome Web Store puede ir por detrás de GitHub Releases; usa el paquete sin conexión v1.2.10 de la tabla o la página Releases para las funciones más nuevas.
 > Los catálogos Edge Add-ons y Firefox AMO aún no están activos; usa por ahora los paquetes de GitHub Release y enlazaremos las tiendas cuando estén disponibles.
 
 ### Instalar el paquete sin conexión
@@ -59,6 +59,7 @@ Los artefactos completos están en cada GitHub Release. Las versiones anteriores
 
 | Versión | Artefactos | Novedades |
 |---|---|---|
+| [v1.2.10](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + escritorio y móvil | **Página Explore**: colecciones curadas por profesión e interés (11 personas, 344 enlaces, guardado con un clic); **blog integrado** multilingüe; **clientes nativos de escritorio y móvil** (macOS / Windows / Linux / Android); **organizar y renombrar con IA** con tu propia API key; **widgets del espacio de trabajo y clima** (función de miembro); calculadora y herramientas locales ampliadas; animaciones de entrada escalonadas y transiciones de menú |
 | [v1.2.9](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Actualización de marca Novdora**: nav-man pasa a Novdora; la extensión y el sitio se mudan a novdora.uk; sistema de diseño Route en todo el sitio; rediseño editorial de la landing; interfaz en 13 idiomas, gestión de suscripciones y eliminación de cuenta; rediseño del login con corrección de Turnstile; mejoras de ajustes |
 | [v1.2.8](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Paquetes e instalación para Edge / Firefox; asistente de migración Raindrop HTML/CSV, Pocket CSV y HTML estándar; sistema de etiquetas con búsqueda `#etiqueta` / `tag:` / frase exacta; `share_target` PWA móvil y panel de añadido rápido; comprobador de enlaces rotos con búsqueda en archive.org; capacidad de sincronización medida (10MB ≈ 171,800 marcadores); política de reembolsos, términos y capturas / demo reales de la landing |
 | [v1.2.7](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.7) | Chrome | Frontend más reciente con membresía / sincronización; mantenimiento de cumplimiento para la tienda |
@@ -71,6 +72,17 @@ Los artefactos completos están en cada GitHub Release. Las versiones anteriores
 | [v1.1.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.1.0) | Chrome | Guardado rápido desde el popup de la barra y gestión de grupos de pestañas |
 | [v1.0.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.0.0) | Chrome | Primera versión pública: espacio de trabajo de nueva pestaña, grupos anidados, almacenamiento local y búsqueda básica |
 
+## Apps de escritorio y móvil
+
+Clientes nativos con runtime nsh que comparten almacenamiento, temas y sincronización con la web.
+
+| Plataforma | Paquete |
+|---|---|
+| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
+| Windows | [Novdora-windows-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
+| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
+| Android | [Novdora-android-1.2.10.apk](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
+
 ## Funciones
 
 - **Espacio de trabajo de nueva pestaña**: una pestaña nueva abre Novdora directamente, sin conexión; búsqueda en el espacio, enlaces frecuentes, grupos y registros de uso reciente.
@@ -81,6 +93,10 @@ Los artefactos completos están en cada GitHub Release. Las versiones anteriores
 - **Guardado móvil**: `share_target` PWA acepta enlaces desde el menú compartir del sistema; panel inferior de añadido rápido y botón flotante con pegado del portapapeles, grupos y etiquetas.
 - **Comprobador de enlaces rotos**: sondea por dominio y reporta vivo / muerto / desconocido; cada enlace muerto ofrece «Buscar en archive.org» en Wayback Machine.
 - **Herramientas locales**: generador de códigos QR, codificación Base64 y más — los datos no salen del dispositivo.
+- **Explore**: colecciones de enlaces curadas por profesión e interés — desarrollador, diseño, IA, videojuegos, investigación y estudio, producto y operaciones, escritura y creación, datos y finanzas, derecho, creadores de contenido, vida y entretenimiento; guarda los enlaces de cualquier colección con un clic.
+- **Blog**: blog integrado y multilingüe — notas de producto y recopilaciones de enlaces (pódcasts recomendados, herramientas de bioinformática, resumen de papers de segmentación).
+- **Apps nativas**: clientes de escritorio y móvil (macOS, Windows, Linux, Android) con runtime nsh; comparten almacenamiento, temas y sincronización con la web.
+- **Organizar y renombrar con IA**: propone grupos y limpia títulos con tu propia API key (OpenAI, DeepSeek, Gemini o cualquier endpoint compatible con OpenAI); las peticiones van solo al proveedor configurado.
 - **Temas e idiomas**: claro / oscuro / sistema, más packs de temas de miembro; la interfaz admite English, 简体中文, 繁體中文, Español, Français, Deutsch, Português, Русский, العربية, Tiếng Việt, Bahasa Indonesia, 日本語, 한국어.
 - **Sincronización y copias**: exportar / restaurar JSON y WebDAV; inicia sesión para activar Novdora Cloud y las 10 últimas versiones en la nube.
   - Capacidad medida (50,000 marcadores mixtos, ~61 B/entrada gzip): **10MB ≈ 171,800 marcadores**; el nivel gratis 100KB ≈ 1,677. Los conteos reales varían según títulos, URL, descripciones y etiquetas.

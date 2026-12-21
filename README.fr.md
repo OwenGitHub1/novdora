@@ -24,16 +24,16 @@ Transformez chaque nouvel onglet en une page de signets propre et rapide qui gar
 
 ## Téléchargements de l'extension
 
-Dernière version : **v1.2.9** · toutes les versions précédentes : [Releases](https://github.com/OwenGitHhub1/novdora/releases)
+Dernière version : **v1.2.10** · toutes les versions précédentes : [Releases](https://github.com/OwenGitHhub1/novdora/releases)
 
-| Navigateur | Recommandé | Paquet hors ligne (v1.2.9) |
+| Navigateur | Recommandé | Paquet hors ligne (v1.2.10) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-chrome-1.2.9.zip) |
-| Edge | [Télécharger le paquet Edge](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) | [novdora-edge-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) |
-| Firefox | [Télécharger le paquet Firefox](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) | [novdora-firefox-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
+| Edge | [Télécharger le paquet Edge](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
+| Firefox | [Télécharger le paquet Firefox](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
 
 > v1.2.9 est la mise à jour de marque Novdora (nav-man devient Novdora ; le site a migré vers novdora.uk).
-> La revue du Chrome Web Store peut prendre du retard sur GitHub Releases — utilisez le paquet hors ligne v1.2.9 ci-dessus ou la page Releases pour les fonctions les plus récentes.
+> La revue du Chrome Web Store peut prendre du retard sur GitHub Releases — utilisez le paquet hors ligne v1.2.10 ci-dessus ou la page Releases pour les fonctions les plus récentes.
 > Les boutiques Edge Add-ons et Firefox AMO ne sont pas encore actives ; utilisez les paquets GitHub Release en attendant, les liens des boutiques seront ajoutés ici une fois en ligne.
 
 ### Installer le paquet hors ligne
@@ -59,6 +59,7 @@ Les artefacts complets se trouvent dans chaque GitHub Release. Les versions ant�
 
 | Version | Artefacts | Nouveautés |
 |---|---|---|
+| [v1.2.10](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + bureau et mobile | **Page Explore** : collections curatées par métier et intérêt (11 personas, 344 liens, enregistrement en un clic) ; **blog intégré** multilingue ; **clients natifs bureau et mobile** (macOS / Windows / Linux / Android) ; **organisation et renommage par IA** avec votre propre clé API ; **widgets et météo du workspace** (fonction membre) ; calculatrice et outils locaux étendus ; animations d'entrée échelonnées et transitions de menu |
 | [v1.2.9](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Mise à jour de marque Novdora** : nav-man devient Novdora ; l'extension et le site passent sur novdora.uk ; système de design Route sur tout le site ; refonte éditoriale de la landing ; interface en 13 langues, gestion des abonnements et suppression de compte ; refonte de la page de connexion avec correctif Turnstile ; améliorations des réglages |
 | [v1.2.8](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Empaquetage et installation Edge / Firefox ; assistant de migration Raindrop HTML/CSV, Pocket CSV et HTML standard ; système d'étiquettes avec recherche `#étiquette` / `tag:` / phrase exacte ; `share_target` PWA mobile et panneau d'ajout rapide ; détection des liens morts avec recherche archive.org ; capacité de synchronisation mesurée (10 Mo ≈ 171 800 signets) ; politique de remboursement, conditions et captures / démo réelles de la landing |
 | [v1.2.7](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.7) | Chrome | Frontend à jour avec abonnement / synchronisation ; maintenance de conformité boutique |
@@ -71,6 +72,17 @@ Les artefacts complets se trouvent dans chaque GitHub Release. Les versions ant�
 | [v1.1.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.1.0) | Chrome | Enregistrement rapide depuis la popup de la barre d'outils et gestion des groupes d'onglets |
 | [v1.0.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.0.0) | Chrome | Première version publique : espace de travail de nouvel onglet, groupes imbriqués, stockage local et recherche de base |
 
+## Apps bureau et mobile
+
+Clients natifs sur runtime nsh partageant stockage, thèmes et synchro cloud avec le web.
+
+| Plateforme | Paquet |
+|---|---|
+| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
+| Windows | [Novdora-windows-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
+| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
+| Android | [Novdora-android-1.2.10.apk](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
+
 ## Fonctionnalités
 
 - **Espace de travail de nouvel onglet** : un nouvel onglet ouvre Novdora directement, hors ligne ; recherche dans l'espace, liens fréquents, groupes et historique d'utilisation récente.
@@ -81,6 +93,10 @@ Les artefacts complets se trouvent dans chaque GitHub Release. Les versions ant�
 - **Enregistrement mobile** : `share_target` PWA accepte les liens depuis le menu partager ; panneau d'ajout rapide en bas et bouton flottant avec collage du presse-papiers, groupes et étiquettes.
 - **Détection des liens morts** : sonde par domaine et rapporte vivant / mort / inconnu ; chaque lien mort offre « Chercher sur archive.org » dans Wayback Machine.
 - **Outils locaux** : générateur de QR code, encodage Base64 et plus — les données ne quittent pas l'appareil.
+- **Explore** : collections de liens curatées par métier et centre d'intérêt — développeur, design, IA, jeux, recherche et étude, produit et ops, écriture et création, données et finance, droit, créateurs de contenu, vie et divertissement ; enregistrez les liens d'une collection en un clic.
+- **Blog** : blog intégré et multilingue — notes produit et sélections de liens (podcasts recommandés, outils de bioinformatique, résumés de papers de segmentation).
+- **Apps natives** : clients bureau et mobile (macOS, Windows, Linux, Android) sur runtime nsh ; partagent stockage, thèmes et synchro cloud avec le web.
+- **Organiser et renommer avec l'IA** : propose des groupes et nettoie les titres avec votre propre clé API (OpenAI, DeepSeek, Gemini ou tout endpoint compatible OpenAI) ; les requêtes vont uniquement au fournisseur configuré.
 - **Thèmes et langues** : clair / sombre / système, plus des packs de thèmes membres ; l'interface prend en charge English, 简体中文, 繁體中文, Español, Français, Deutsch, Português, Русский, العربية, Tiếng Việt, Bahasa Indonesia, 日本語, 한국어.
 - **Synchronisation et sauvegardes** : export / restauration JSON et WebDAV ; connectez-vous pour activer Novdora Cloud et les 10 dernières versions cloud.
   - Capacité mesurée (50 000 signets mixtes, ~61 o/entrée gzip) : **10 Mo ≈ 171 800 signets** ; le niveau gratuit 100 Ko ≈ 1 677. Les comptes réels varient selon les titres, URL, descriptions et étiquettes.

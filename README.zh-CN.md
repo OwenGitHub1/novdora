@@ -24,16 +24,16 @@
 
 ## 浏览器扩展下载
 
-最新版本：**v1.2.9** · 所有历史版本见 [Releases](https://github.com/OwenGitHhub1/novdora/releases)
+最新版本：**v1.2.10** · 所有历史版本见 [Releases](https://github.com/OwenGitHhub1/novdora/releases)
 
-| 浏览器 | 推荐安装 | 离线安装包（v1.2.9） |
+| 浏览器 | 推荐安装 | 离线安装包（v1.2.10） |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-chrome-1.2.9.zip) |
-| Edge | [下载 Edge 扩展包](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) | [novdora-edge-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-edge-1.2.9.zip) |
-| Firefox | [下载 Firefox 扩展包](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) | [novdora-firefox-1.2.9.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.9/novdora-firefox-1.2.9.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
+| Edge | [下载 Edge 扩展包](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
+| Firefox | [下载 Firefox 扩展包](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
 
 > v1.2.9 为 Novdora 品牌更新包（nav-man 更名 Novdora，站点迁移至 novdora.uk）。
-> Chrome Web Store 的审核版本可能略滞后于 GitHub Releases；需要最新功能时请使用上表中的 v1.2.9 离线包或 Release 页面。
+> Chrome Web Store 的审核版本可能略滞后于 GitHub Releases；需要最新功能时请使用上表中的 v1.2.10 离线包或 Release 页面。
 > Edge Add-ons 与 Firefox AMO 商店上架流程尚未完成，当前请直接使用 GitHub Release 安装包；上架后会在本页更新商店链接。
 
 ### 安装离线包
@@ -59,6 +59,7 @@
 
 | 版本 | 发布产物 | 主要变化 |
 |---|---|---|
+| [v1.2.10](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + 桌面与移动 | **Explore 探索页**：按职业与兴趣策划的链接合集（11 个 persona、344 链接、一键收藏）；**内置博客**（多语言文章）；**原生桌面与移动客户端**（macOS / Windows / Linux / Android）；**AI 整理与重命名**（自带 API key：OpenAI / DeepSeek / Gemini / 自定义）；**工作区小组件与实时天气**（会员功能）；计算器与本地工具扩充；卡片交错入场动画与菜单 View Transition 过渡 |
 | [v1.2.9](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora 品牌更新**：nav-man 更名为 Novdora，扩展与站点迁移至 novdora.uk；Route 设计系统全站应用；落地页 editorial 改版；13 语言界面、订阅管理与账号删除；登录页重设计与 Turnstile 修复；设置页改进 |
 | [v1.2.8](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | 新增 Edge / Firefox 打包与安装支持；新增 Raindrop HTML/CSV、Pocket CSV、标准 HTML 迁移向导；标签系统与 `#标签` / `tag:` / 精确短语搜索增强；移动端 PWA `share_target` 与快速添加面板；死链检测新增 archive.org 存档入口；同步容量实测展示（10MB ≈ 171,800 条书签）；退款政策、服务条款与落地页真实截图/演示录屏 |
 | [v1.2.7](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.7) | Chrome | 同步最新前端与会员/同步体验，商店合规维护 |
@@ -71,6 +72,17 @@
 | [v1.1.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.1.0) | Chrome | 新增工具栏弹窗快捷收藏与标签页分组能力 |
 | [v1.0.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.0.0) | Chrome | 首个公开版本：新标签页导航工作台、嵌套分组、本地存储与基础搜索 |
 
+## 桌面与移动客户端
+
+基于 nsh 运行时的原生客户端，与网页版共用同一存储、主题与云同步。
+
+| 平台 | 安装包 |
+|---|---|
+| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
+| Windows | [Novdora-windows-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
+| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
+| Android | [Novdora-android-1.2.10.apk](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
+
 ## 功能
 
 - **新标签页工作台**：打开新标签页直接进入 Novdora，离线可用；支持工作台搜索、常用链接、分组与最近使用记录。
@@ -81,6 +93,10 @@
 - **移动端保存**：PWA `share_target` 支持从系统分享菜单发送链接到 Novdora；移动端提供底部快速添加面板与悬浮「快速添加」按钮，支持粘贴剪贴板、分组与标签。
 - **死链检测**：按域名探测失效链接，结果显示存活 / 失效 / 未知；每条失效链接可一键「在 archive.org 查找存档」，在 Wayback Machine 中查找历史快照。
 - **本地工具**：内置二维码生成、Base64 编解码等本地小工具，数据不上传。
+- **Explore 探索页**：按职业与兴趣策划的链接合集——开发者、设计、AI 探索、游戏、科研学习、产品运营、写作创作、数据金融、法律、内容创作、生活娱乐；任意合集一键收藏入库。
+- **博客**：内置多语言博客——产品笔记与精选链接合集（播客推荐、生物信息学工具、分割论文汇总）。
+- **原生客户端**：macOS / Windows / Linux / Android 桌面与移动客户端（nsh 运行时），与网页版共用同一存储、主题与云同步。
+- **AI 整理与重命名**：用自己的 API key（OpenAI、DeepSeek、Gemini 或任意 OpenAI 兼容端点）提议分组与清理标题；请求只发往你配置的提供方。
 - **主题与语言**：浅色 / 深色 / 跟随系统，以及会员主题包；界面支持 English、简体中文、繁體中文、Español、Français、Deutsch、Português、Русский、العربية、Tiếng Việt、Bahasa Indonesia、日本語、한국어。
 - **云同步与备份**：JSON 导出 / 恢复备份、WebDAV 同步；登录后可开启 Novdora Cloud 同步与最近 10 份云端历史版本。
   - 同步容量实测（50,000 条混合书签样本，gzip 约 61 B/条）：**10MB ≈ 171,800 条书签**；免费档 100KB ≈ 1,677 条书签。实际可容纳数量随标题、网址、描述与标签长度浮动。
