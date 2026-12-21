@@ -24,13 +24,13 @@
 
 ## 浏览器扩展下载
 
-最新版本：**v1.2.10** · 所有历史版本见 [Releases](https://github.com/OwenGitHhub1/novdora/releases)
+最新版本：**v1.2.10** · 所有历史版本见 [Releases](https://github.com//novdora/releases)
 
 | 浏览器 | 推荐安装 | 离线安装包（v1.2.10） |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
-| Edge | [下载 Edge 扩展包](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
-| Firefox | [下载 Firefox 扩展包](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
+| Edge | [下载 Edge 扩展包](https://github.com//novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
+| Firefox | [下载 Firefox 扩展包](https://github.com//novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
 
 > v1.2.9 为 Novdora 品牌更新包（nav-man 更名 Novdora，站点迁移至 novdora.uk）。
 > Chrome Web Store 的审核版本可能略滞后于 GitHub Releases；需要最新功能时请使用上表中的 v1.2.10 离线包或 Release 页面。
@@ -59,18 +59,18 @@
 
 | 版本 | 发布产物 | 主要变化 |
 |---|---|---|
-| [v1.2.10](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + 桌面与移动 | **Explore 探索页**：按职业与兴趣策划的链接合集（11 个 persona、344 链接、一键收藏）；**内置博客**（多语言文章）；**原生桌面与移动客户端**（macOS / Windows / Linux / Android）；**AI 整理与重命名**（自带 API key：OpenAI / DeepSeek / Gemini / 自定义）；**工作区小组件与实时天气**（会员功能）；计算器与本地工具扩充；卡片交错入场动画与菜单 View Transition 过渡 |
-| [v1.2.9](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora 品牌更新**：nav-man 更名为 Novdora，扩展与站点迁移至 novdora.uk；Route 设计系统全站应用；落地页 editorial 改版；13 语言界面、订阅管理与账号删除；登录页重设计与 Turnstile 修复；设置页改进 |
-| [v1.2.8](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | 新增 Edge / Firefox 打包与安装支持；新增 Raindrop HTML/CSV、Pocket CSV、标准 HTML 迁移向导；标签系统与 `#标签` / `tag:` / 精确短语搜索增强；移动端 PWA `share_target` 与快速添加面板；死链检测新增 archive.org 存档入口；同步容量实测展示（10MB ≈ 171,800 条书签）；退款政策、服务条款与落地页真实截图/演示录屏 |
-| [v1.2.7](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.7) | Chrome | 同步最新前端与会员/同步体验，商店合规维护 |
-| [v1.2.6](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.6) | Chrome | 新增日语、韩语界面，共支持 10 种语言 |
-| [v1.2.5](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.5) | Chrome | 会员三款主题包（鎏金 / 丝绒 / 白瓷） |
-| [v1.2.4](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.4) | Chrome | 移除 `tabs` 权限，弹窗改用 `activeTab` 仅读取当前活动标签页；商店权限合规修复 |
-| [v1.2.3](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.3) | Chrome | 权限直接调用与合规打包门禁；同步最新界面、工具市场、会员与自动同步 |
-| [v1.2.2](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.2) | Chrome | 搜索未命中本地链接时使用浏览器默认搜索引擎（`chrome.search.query`），不写死搜索引擎 |
-| [v1.2.1](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.2.1) | Chrome | 任意站点元数据抓取改为运行时按站点授权（`optional_host_permissions`）；扩展登录流程完善 |
-| [v1.1.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.1.0) | Chrome | 新增工具栏弹窗快捷收藏与标签页分组能力 |
-| [v1.0.0](https://github.com/OwenGitHhub1/novdora/releases/tag/v1.0.0) | Chrome | 首个公开版本：新标签页导航工作台、嵌套分组、本地存储与基础搜索 |
+| [v1.2.10](https://github.com//novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + 桌面与移动 | **Explore 探索页**：按职业与兴趣策划的链接合集（11 个 persona、344 链接、一键收藏）；**内置博客**（多语言文章）；**原生桌面与移动客户端**（macOS / Windows / Linux / Android）；**AI 整理与重命名**（自带 API key：OpenAI / DeepSeek / Gemini / 自定义）；**工作区小组件与实时天气**（会员功能）；计算器与本地工具扩充；卡片交错入场动画与菜单 View Transition 过渡 |
+| [v1.2.9](https://github.com//novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora 品牌更新**：nav-man 更名为 Novdora，扩展与站点迁移至 novdora.uk；Route 设计系统全站应用；落地页 editorial 改版；13 语言界面、订阅管理与账号删除；登录页重设计与 Turnstile 修复；设置页改进 |
+| [v1.2.8](https://github.com//novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | 新增 Edge / Firefox 打包与安装支持；新增 Raindrop HTML/CSV、Pocket CSV、标准 HTML 迁移向导；标签系统与 `#标签` / `tag:` / 精确短语搜索增强；移动端 PWA `share_target` 与快速添加面板；死链检测新增 archive.org 存档入口；同步容量实测展示（10MB ≈ 171,800 条书签）；退款政策、服务条款与落地页真实截图/演示录屏 |
+| [v1.2.7](https://github.com//novdora/releases/tag/v1.2.7) | Chrome | 同步最新前端与会员/同步体验，商店合规维护 |
+| [v1.2.6](https://github.com//novdora/releases/tag/v1.2.6) | Chrome | 新增日语、韩语界面，共支持 10 种语言 |
+| [v1.2.5](https://github.com//novdora/releases/tag/v1.2.5) | Chrome | 会员三款主题包（鎏金 / 丝绒 / 白瓷） |
+| [v1.2.4](https://github.com//novdora/releases/tag/v1.2.4) | Chrome | 移除 `tabs` 权限，弹窗改用 `activeTab` 仅读取当前活动标签页；商店权限合规修复 |
+| [v1.2.3](https://github.com//novdora/releases/tag/v1.2.3) | Chrome | 权限直接调用与合规打包门禁；同步最新界面、工具市场、会员与自动同步 |
+| [v1.2.2](https://github.com//novdora/releases/tag/v1.2.2) | Chrome | 搜索未命中本地链接时使用浏览器默认搜索引擎（`chrome.search.query`），不写死搜索引擎 |
+| [v1.2.1](https://github.com//novdora/releases/tag/v1.2.1) | Chrome | 任意站点元数据抓取改为运行时按站点授权（`optional_host_permissions`）；扩展登录流程完善 |
+| [v1.1.0](https://github.com//novdora/releases/tag/v1.1.0) | Chrome | 新增工具栏弹窗快捷收藏与标签页分组能力 |
+| [v1.0.0](https://github.com//novdora/releases/tag/v1.0.0) | Chrome | 首个公开版本：新标签页导航工作台、嵌套分组、本地存储与基础搜索 |
 
 ## 桌面与移动客户端
 
@@ -78,10 +78,10 @@
 
 | 平台 | 安装包 |
 |---|---|
-| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
-| Windows | [Novdora-windows-1.2.10.zip](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
-| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
-| Android | [Novdora-android-1.2.10.apk](https://github.com/OwenGitHhub1/novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
+| macOS (Apple silicon) | [Novdora-macos-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/Novdora-macos-1.2.10.zip) |
+| Windows | [Novdora-windows-1.2.10.zip](https://github.com//novdora/releases/download/v1.2.10/Novdora-windows-1.2.10.zip) |
+| Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com//novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
+| Android | [Novdora-android-1.2.10.apk](https://github.com//novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
 
 ## 功能
 
@@ -120,6 +120,6 @@
 
 ## 反馈与支持
 
-- 问题反馈：本仓库 [Issues](https://github.com/OwenGitHhub1/novdora/issues)
+- 问题反馈：本仓库 [Issues](https://github.com//novdora/issues)
 - 联系邮箱：support@owenonline.uk
 - 版权与分发：本仓库仅包含说明文档与官方发布的扩展安装包；Novdora 源代码为私有维护，发布包请从本仓库 Releases 或官方商店下载。
