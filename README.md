@@ -24,17 +24,17 @@ Turn every new tab into a clean, fast page that keeps your data on-device: bookm
 
 ## Browser extension downloads
 
-Latest version: **v1.2.10** · all past releases: [Releases](https://github.com/OwenGitHub1/novdora/releases)
+Latest version: **v1.2.13** · all past releases: [Releases](https://github.com/OwenGitHub1/novdora/releases)
 
-| Browser | Recommended | Offline package (v1.2.10) |
+| Browser | Recommended | Offline package (v1.2.13) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/nav-man-%E7%BD%91%E5%9D%80%E5%AF%BC%E8%88%AA/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-chrome-1.2.10.zip) |
-| Edge | [Download Edge package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) | [novdora-edge-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-edge-1.2.10.zip) |
-| Firefox | [Download Firefox package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) | [novdora-firefox-1.2.10.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/novdora-firefox-1.2.10.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-chrome-1.2.13.zip) |
+| Edge | [Download Edge package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-edge-1.2.13.zip) | [novdora-edge-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-edge-1.2.13.zip) |
+| Firefox | [Download Firefox package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-firefox-1.2.13.zip) | [novdora-firefox-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-firefox-1.2.13.zip) |
 
 > v1.2.9 is the Novdora brand-update release (nav-man renamed to Novdora; the site moved to novdora.uk).
-> The Chrome Web Store review may lag behind GitHub Releases — use the v1.2.10 offline package above or the Releases page for the newest features.
-> Edge Add-ons and Firefox AMO listings are not live yet; use the GitHub Release packages for now, and store links will be added here once listed.
+> The Chrome Web Store listing is live (Novdora — Private Start Page). If store review lags behind GitHub Releases, use the v1.2.13 offline package above or the Releases page for the newest features.
+> Firefox is also on AMO (existing listing, currently named “nav-man — Private Start Page”): https://addons.mozilla.org/en-US/firefox/addon/nav-man-private-start-page/. Edge Add-ons listing is not live yet; use the GitHub Release package for now.
 
 ### Install the offline package
 
@@ -59,6 +59,7 @@ Full artifacts live in each GitHub Release. Releases before v1.2.8 shipped Chrom
 
 | Version | Artifacts | Highlights |
 |---|---|---|
+| [v1.2.13](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.13) | Chrome / Edge / Firefox | **AI provider expansion** (15+ OpenAI-compatible providers with logos, BYOK). **AI organize & tracking cleanup are free** (no Premium gate). Landing/pricing copy aligned with actual entitlements; refreshed store screenshots. |
 | [v1.2.10](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + desktop & mobile | **Explore page**: curated link collections by profession & interest (11 personas, 344 links, one-click save); **built-in blog** with multilingual articles; **native desktop & mobile clients** (macOS / Windows / Linux / Android); **AI organize & rename** with your own API key (OpenAI / DeepSeek / Gemini / custom); **workspace widgets & live weather** (member feature); calculator and expanded local tools; staggered card entrance animations and view-transition menu switches |
 | [v1.2.9](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora brand update**: nav-man renamed to Novdora; extension and site moved to novdora.uk; Route design system applied site-wide; editorial landing-page redesign; 13-language UI, subscription management and account deletion; login-page redesign with Turnstile fix; settings improvements |
 | [v1.2.8](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.8) | Chrome / Edge / Firefox | Edge / Firefox packaging and install support; Raindrop HTML/CSV, Pocket CSV and standard HTML migration wizard; tag system with `#tag` / `tag:` / exact-phrase search; mobile PWA `share_target` and quick-add panel; dead-link checker with archive.org lookup; measured sync capacity (10MB ≈ 171,800 bookmarks); refund policy, terms of service and real landing-page screenshots / demo video |
