@@ -24,16 +24,16 @@
 
 ## 浏览器扩展下载
 
-最新版本：**v1.2.13** · 所有历史版本见 [Releases](https://github.com/OwenGitHub1/novdora/releases)
+最新版本：**v1.2.14** · 所有历史版本见 [Releases](https://github.com/OwenGitHub1/novdora/releases)
 
-| 浏览器 | 推荐安装 | 离线安装包（v1.2.10） |
+| 浏览器 | 推荐安装 | 离线安装包（v1.2.14） |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-chrome-1.2.13.zip) |
-| Edge | [下载 Edge 扩展包](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-edge-1.2.13.zip) | [novdora-edge-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-edge-1.2.13.zip) |
-| Firefox | [下载 Firefox 扩展包](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-firefox-1.2.13.zip) | [novdora-firefox-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-firefox-1.2.13.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-chrome-1.2.14.zip) |
+| Edge | [下载 Edge 扩展包](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) | [novdora-edge-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) |
+| Firefox | [下载 Firefox 扩展包](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) | [novdora-firefox-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) |
 
 > v1.2.9 为 Novdora 品牌更新包（nav-man 更名 Novdora，站点迁移至 novdora.uk）。
-> Chrome Web Store 已上架（Novdora — Private Start Page）。若商店审核滞后于 GitHub Releases，可使用上表中的 v1.2.13 离线包或 Release 页面获取最新功能。
+> Chrome Web Store 已上架（Novdora — Private Start Page）。若商店审核滞后于 GitHub Releases，可使用上表中的 v1.2.14 离线包或 Release 页面获取最新功能。
 > Firefox 已在 AMO 上架（现有条目，名称仍为 “nav-man — Private Start Page”）：https://addons.mozilla.org/en-US/firefox/addon/nav-man-private-start-page/。Edge Add-ons 商店上架尚未完成，当前请直接使用 GitHub Release 安装包。
 
 ### 安装离线包
@@ -59,6 +59,7 @@
 
 | 版本 | 发布产物 | 主要变化 |
 |---|---|---|
+| [v1.2.14](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.14) | Chrome / Edge / Firefox | **小组件会员提示修复**：非会员添加小组件仅在小组件 Tab 内显示轻量 toast，并修复被设置弹窗遮罩遮挡的问题；不再出现顶部红色错误条。 |
 | [v1.2.13](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.13) | Chrome / Edge / Firefox | **AI 供应商扩展**（15+ OpenAI 兼容供应商与图标，BYOK）。**AI 整理与追踪参数清理免费开放**（不再要求会员）。落地页/定价文案与实际权益对齐；刷新商店截图。 |
 | [v1.2.10](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + 桌面与移动 | **Explore 探索页**：按职业与兴趣策划的链接合集（11 个 persona、344 链接、一键收藏）；**内置博客**（多语言文章）；**原生桌面与移动客户端**（macOS / Windows / Linux / Android）；**AI 整理与重命名**（自带 API key：OpenAI / DeepSeek / Gemini / 自定义）；**工作区小组件与实时天气**（会员功能）；计算器与本地工具扩充；卡片交错入场动画与菜单 View Transition 过渡 |
 | [v1.2.9](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Novdora 品牌更新**：nav-man 更名为 Novdora，扩展与站点迁移至 novdora.uk；Route 设计系统全站应用；落地页 editorial 改版；13 语言界面、订阅管理与账号删除；登录页重设计与 Turnstile 修复；设置页改进 |

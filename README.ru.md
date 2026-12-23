@@ -24,16 +24,16 @@
 
 ## Загрузки расширения
 
-Последняя версия: **v1.2.13** · все предыдущие релизы: [Releases](https://github.com/OwenGitHub1/novdora/releases)
+Последняя версия: **v1.2.14** · все предыдущие релизы: [Releases](https://github.com/OwenGitHub1/novdora/releases)
 
-| Браузер | Рекомендуется | Офлайн-пакет (v1.2.13) |
+| Браузер | Рекомендуется | Офлайн-пакет (v1.2.14) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-chrome-1.2.13.zip) |
-| Edge | [Скачать пакет Edge](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-edge-1.2.13.zip) | [novdora-edge-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-edge-1.2.13.zip) |
-| Firefox | [Скачать пакет Firefox](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-firefox-1.2.13.zip) | [novdora-firefox-1.2.13.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.13/novdora-firefox-1.2.13.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-chrome-1.2.14.zip) |
+| Edge | [Скачать пакет Edge](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) | [novdora-edge-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) |
+| Firefox | [Скачать пакет Firefox](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) | [novdora-firefox-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) |
 
 > v1.2.9 — обновление бренда Novdora (nav-man переименован в Novdora; сайт переехал на novdora.uk).
-> Расширение опубликовано в Chrome Web Store (Novdora — Private Start Page). Если проверка магазина отстаёт от GitHub Releases, используйте офлайн-пакет v1.2.13 или страницу Releases.
+> Расширение опубликовано в Chrome Web Store (Novdora — Private Start Page). Если проверка магазина отстаёт от GitHub Releases, используйте офлайн-пакет v1.2.14 или страницу Releases.
 > Firefox также доступен в AMO (существующая карточка, сейчас называется «nav-man — Private Start Page»): https://addons.mozilla.org/en-US/firefox/addon/nav-man-private-start-page/. Edge Add-ons ещё не опубликован; пока используйте пакет из GitHub Release.
 
 ### Установка офлайн-пакета
@@ -59,6 +59,7 @@
 
 | Версия | Артефакты | Изменения |
 |---|---|---|
+| [v1.2.14](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.14) | Chrome / Edge / Firefox | **Исправлено Pro-уведомление о виджетах**: при добавлении виджета без подписки теперь показывается лёгкий toast поверх окна настроек вместо красной полосы ошибки. |
 | [v1.2.13](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.13) | Chrome / Edge / Firefox | **Больше AI-провайдеров** (15+ совместимых с OpenAI, с логотипами, BYOK). **AI-упорядочивание и очистка трекинга бесплатны** (без Premium). Тексты лендинга/тарифов выровнены с реальными правами; скриншоты магазина обновлены. |
 | [v1.2.10](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + десктоп и мобильные | **Страница Explore**: курируемые подборки по профессии и интересам (11 персон, 344 ссылки, сохранение в один клик); **встроенный блог** (многоязычные статьи); **нативные десктопные и мобильные клиенты** (macOS / Windows / Linux / Android); **ИИ-сортировка и переименование** с собственным API-ключом; **виджеты и погода** (функция участника); калькулятор и расширенные локальные инструменты; ступенчатые анимации карточек и переходы меню |
 | [v1.2.9](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.9) | Chrome / Edge / Firefox | **Обновление бренда Novdora**: nav-man переименован в Novdora; расширение и сайт переехали на novdora.uk; дизайн-система Route на всём сайте; редакционный редизайн лендинга; интерфейс на 13 языках, управление подпиской и удаление аккаунта; редизайн страницы входа с исправлением Turnstile; улучшения настроек |
