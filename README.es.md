@@ -24,16 +24,16 @@ Convierte cada nueva pestaña en una página de marcadores limpia y rápida que 
 
 ## Descargas de la extensión
 
-Última versión: **v1.2.14** · todas las versiones anteriores: [Releases](https://github.com/OwenGitHub1/novdora/releases)
+Última versión: **v1.2.15** · todas las versiones anteriores: [Releases](https://github.com/OwenGitHub1/novdora/releases)
 
-| Navegador | Recomendado | Paquete sin conexión (v1.2.14) |
+| Navegador | Recomendado | Paquete sin conexión (v1.2.15) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-chrome-1.2.14.zip) |
-| Edge | [Descargar paquete Edge](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) | [novdora-edge-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) |
-| Firefox | [Descargar paquete Firefox](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) | [novdora-firefox-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-chrome-1.2.15.zip) |
+| Edge | [Descargar paquete Edge](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-edge-1.2.15.zip) | [novdora-edge-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-edge-1.2.15.zip) |
+| Firefox | [Descargar paquete Firefox](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-firefox-1.2.15.zip) | [novdora-firefox-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-firefox-1.2.15.zip) |
 
 > v1.2.9 es la actualización de marca Novdora (nav-man pasa a llamarse Novdora; el sitio se mudó a novdora.uk).
-> Chrome Web Store ya está publicado (Novdora — Private Start Page). Si la revisión de la tienda va por detrás de GitHub Releases, usa el paquete sin conexión v1.2.14 o la página Releases.
+> Chrome Web Store ya está publicado (Novdora — Private Start Page). Si la revisión de la tienda va por detrás de GitHub Releases, usa el paquete sin conexión v1.2.15 o la página Releases.
 > Firefox también está en AMO (listado existente, actualmente llamado “nav-man — Private Start Page”): https://addons.mozilla.org/en-US/firefox/addon/nav-man-private-start-page/. Edge Add-ons aún no está publicado; usa por ahora el paquete de GitHub Release.
 
 ### Instalar el paquete sin conexión
@@ -59,6 +59,7 @@ Los artefactos completos están en cada GitHub Release. Las versiones anteriores
 
 | Versión | Artefactos | Novedades |
 |---|---|---|
+| [v1.2.15](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.15) | Chrome / Edge / Firefox | **Correcciones de popup e inicio de sesión**: popup de acción fijo de 360px, selector de grupos en árbol y cierre automático al guardar; el inicio de sesión de la extensión reutiliza el formulario integrado con Google; el popup detecta automáticamente el idioma del navegador. |
 | [v1.2.14](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.14) | Chrome / Edge / Firefox | **Aviso Pro de widgets corregido**: al añadir un widget sin ser miembro ahora se muestra un toast ligero sobre el diálogo de ajustes en lugar de una barra de error roja. |
 | [v1.2.13](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.13) | Chrome / Edge / Firefox | **Más proveedores de IA** (15+ compatibles con OpenAI, con logos, BYOK). **La organización con IA y la limpieza de seguimiento son gratis** (sin Premium). Textos de landing/precios alineados con los derechos reales; capturas de tienda actualizadas. |
 | [v1.2.10](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + escritorio y móvil | **Página Explore**: colecciones curadas por profesión e interés (11 personas, 344 enlaces, guardado con un clic); **blog integrado** multilingüe; **clientes nativos de escritorio y móvil** (macOS / Windows / Linux / Android); **organizar y renombrar con IA** con tu propia API key; **widgets del espacio de trabajo y clima** (función de miembro); calculadora y herramientas locales ampliadas; animaciones de entrada escalonadas y transiciones de menú |

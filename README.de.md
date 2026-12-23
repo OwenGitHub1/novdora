@@ -24,16 +24,16 @@ Verwandle jeden neuen Tab in eine aufgeräumte, schnelle Lesezeichen-Seite, die 
 
 ## Erweiterungs-Downloads
 
-Neueste Version: **v1.2.14** · alle älteren Versionen: [Releases](https://github.com/OwenGitHub1/novdora/releases)
+Neueste Version: **v1.2.15** · alle älteren Versionen: [Releases](https://github.com/OwenGitHub1/novdora/releases)
 
-| Browser | Empfohlen | Offline-Paket (v1.2.14) |
+| Browser | Empfohlen | Offline-Paket (v1.2.15) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-chrome-1.2.14.zip) |
-| Edge | [Edge-Paket herunterladen](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) | [novdora-edge-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) |
-| Firefox | [Firefox-Paket herunterladen](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) | [novdora-firefox-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-chrome-1.2.15.zip) |
+| Edge | [Edge-Paket herunterladen](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-edge-1.2.15.zip) | [novdora-edge-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-edge-1.2.15.zip) |
+| Firefox | [Firefox-Paket herunterladen](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-firefox-1.2.15.zip) | [novdora-firefox-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-firefox-1.2.15.zip) |
 
 > v1.2.9 ist das Novdora-Markenupdate (nav-man wird Novdora; die Seite ist auf novdora.uk umgezogen).
-> Der Chrome Web Store-Eintrag ist live (Novdora — Private Start Page). Wenn die Store-Prüfung hinter GitHub Releases liegt, nutze das v1.2.14-Offline-Paket oder die Releases-Seite.
+> Der Chrome Web Store-Eintrag ist live (Novdora — Private Start Page). Wenn die Store-Prüfung hinter GitHub Releases liegt, nutze das v1.2.15-Offline-Paket oder die Releases-Seite.
 > Firefox ist auch auf AMO verfügbar (bestehender Eintrag, derzeit „nav-man — Private Start Page“): https://addons.mozilla.org/en-US/firefox/addon/nav-man-private-start-page/. Edge Add-ons ist noch nicht gelistet; nutze vorerst das GitHub-Release-Paket.
 
 ### Das Offline-Paket installieren
@@ -59,6 +59,7 @@ Komplette Artefakte liegen in jedem GitHub Release. Releases vor v1.2.8 enthielt
 
 | Version | Artefakte | Änderungen |
 |---|---|---|
+| [v1.2.15](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.15) | Chrome / Edge / Firefox | **Popup- & Login-Fixes**: Aktions-Popup fest 360px, Baum-Gruppenauswahl, automatisches Schließen nach dem Speichern; Extension-Login nutzt das integrierte Formular mit Google; Popup-Sprache folgt automatisch der Browsersprache. |
 | [v1.2.14](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.14) | Chrome / Edge / Firefox | **Pro-Hinweis für Widgets korrigiert**: Nicht-Mitglieder sehen beim Hinzufügen eines Widgets jetzt einen leichten Toast über dem Einstellungsdialog statt einer roten Fehlerleiste. |
 | [v1.2.13](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.13) | Chrome / Edge / Firefox | **Mehr KI-Anbieter** (15+ OpenAI-kompatibel, Logos, BYOK). **KI-Organisation und Tracking-Bereinigung sind kostenlos** (ohne Premium). Landing-/Preistexte an tatsächliche Rechte angepasst; Store-Screenshots aktualisiert. |
 | [v1.2.10](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + Desktop & Mobile | **Explore-Seite**: kuratierte Sammlungen nach Beruf & Interesse (11 Personas, 344 Links, Klick-Speichern); **eingebautes Blog** (mehrsprachige Artikel); **native Desktop- & Mobile-Clients** (macOS / Windows / Linux / Android); **KI-Organisieren & Umbenennen** mit eigenem API-Key; **Widgets & Live-Wetter** (Mitgliedsfunktion); Taschenrechner und erweiterte lokale Tools; gestaffelte Karten-Animationen und View-Transition-Menüwechsel |

@@ -24,16 +24,16 @@ Turn every new tab into a clean, fast page that keeps your data on-device: bookm
 
 ## Browser extension downloads
 
-Latest version: **v1.2.14** · all past releases: [Releases](https://github.com/OwenGitHub1/novdora/releases)
+Latest version: **v1.2.15** · all past releases: [Releases](https://github.com/OwenGitHub1/novdora/releases)
 
-| Browser | Recommended | Offline package (v1.2.14) |
+| Browser | Recommended | Offline package (v1.2.15) |
 |---|---|---|
-| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-chrome-1.2.14.zip) |
-| Edge | [Download Edge package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) | [novdora-edge-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-edge-1.2.14.zip) |
-| Firefox | [Download Firefox package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) | [novdora-firefox-1.2.14.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.14/novdora-firefox-1.2.14.zip) |
+| Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/novdora-%E2%80%94-private-start-p/aahgafdbkfpkcmbgjfpmnlmaomfcapma) | [novdora-chrome-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-chrome-1.2.15.zip) |
+| Edge | [Download Edge package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-edge-1.2.15.zip) | [novdora-edge-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-edge-1.2.15.zip) |
+| Firefox | [Download Firefox package](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-firefox-1.2.15.zip) | [novdora-firefox-1.2.15.zip](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.15/novdora-firefox-1.2.15.zip) |
 
 > v1.2.9 is the Novdora brand-update release (nav-man renamed to Novdora; the site moved to novdora.uk).
-> The Chrome Web Store listing is live (Novdora — Private Start Page). If store review lags behind GitHub Releases, use the v1.2.14 offline package above or the Releases page for the newest features.
+> The Chrome Web Store listing is live (Novdora — Private Start Page). If store review lags behind GitHub Releases, use the v1.2.15 offline package above or the Releases page for the newest features.
 > Firefox is also on AMO (existing listing, currently named “nav-man — Private Start Page”): https://addons.mozilla.org/en-US/firefox/addon/nav-man-private-start-page/. Edge Add-ons listing is not live yet; use the GitHub Release package for now.
 
 ### Install the offline package
@@ -59,6 +59,7 @@ Full artifacts live in each GitHub Release. Releases before v1.2.8 shipped Chrom
 
 | Version | Artifacts | Highlights |
 |---|---|---|
+| [v1.2.15](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.15) | Chrome / Edge / Firefox | **Popup & login fixes**: 360px action popup, tree group picker, auto-close after save; extension login reuses the in-app form with Google sign-in; popup language auto-detects from the browser. |
 | [v1.2.14](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.14) | Chrome / Edge / Firefox | **Widget Pro notice fix**: non-member widget add now shows a lightweight toast above the settings dialog instead of a red error banner. |
 | [v1.2.13](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.13) | Chrome / Edge / Firefox | **AI provider expansion** (15+ OpenAI-compatible providers with logos, BYOK). **AI organize & tracking cleanup are free** (no Premium gate). Landing/pricing copy aligned with actual entitlements; refreshed store screenshots. |
 | [v1.2.10](https://github.com/OwenGitHub1/novdora/releases/tag/v1.2.10) | Chrome / Edge / Firefox + desktop & mobile | **Explore page**: curated link collections by profession & interest (11 personas, 344 links, one-click save); **built-in blog** with multilingual articles; **native desktop & mobile clients** (macOS / Windows / Linux / Android); **AI organize & rename** with your own API key (OpenAI / DeepSeek / Gemini / custom); **workspace widgets & live weather** (member feature); calculator and expanded local tools; staggered card entrance animations and view-transition menu switches |
