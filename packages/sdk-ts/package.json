@@ -1,0 +1,49 @@
+{
+  "name": "@novdora/sdk",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript SDK for the Novdora REST API",
+  "keywords": [
+    "novdora",
+    "bookmarks",
+    "links",
+    "bookmark-manager",
+    "sdk",
+    "typescript"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "CHANGELOG.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "sideEffects": false,
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "author": "Novdora <support@owenonline.uk>",
+  "license": "MIT",
+  "homepage": "https://novdora.uk/api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OwenGitHub1/novdora.git",
+    "directory": "packages/sdk-ts"
+  },
+  "bugs": {
+    "url": "https://github.com/OwenGitHub1/novdora/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

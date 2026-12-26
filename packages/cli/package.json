@@ -1,0 +1,36 @@
+{
+  "name": "@novdora/cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency command-line interface for the Novdora REST API",
+  "keywords": ["novdora", "bookmarks", "links", "cli", "bookmark-manager"],
+  "type": "module",
+  "bin": {
+    "novdora": "./bin/novdora.mjs"
+  },
+  "exports": {
+    ".": "./lib/cli.mjs",
+    "./api": "./lib/api.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": ["bin", "lib", "README.md", "CHANGELOG.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "Novdora <support@owenonline.uk>",
+  "license": "MIT",
+  "homepage": "https://novdora.uk/api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OwenGitHub1/novdora.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/OwenGitHub1/novdora/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

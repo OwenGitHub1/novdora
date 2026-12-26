@@ -8,7 +8,7 @@
 
 ![Novdora 工作台](https://novdora.uk/lp/media/novdora-app.webp)
 
-> 本儲存庫只用於發布產品說明與各版本瀏覽器擴充功能安裝包，**不包含原始碼**。
+> 本儲存庫發布產品說明、各版本瀏覽器擴充功能安裝包，以及開源開發者工具（TypeScript/Python SDK、CLI、MCP、整合範例、OpenAPI）。Novdora 網頁應用與雲同步服務端原始碼保持私有；見 [開發者工具](README.md#open-source-developer-tools)。
 
 ## 線上頁面
 
@@ -125,4 +125,4 @@
 
 - 問題回饋：本儲存庫 [Issues](https://github.com/OwenGitHub1/novdora/issues)
 - 聯絡信箱：support@owenonline.uk
-- 版權與散佈：本儲存庫僅包含說明文件與官方發布的擴充功能安裝包；Novdora 原始碼為私有維護，安裝包請從本儲存庫 Releases 或官方商店下載。
+- 版權與散佈：本儲存庫的開源開發者工具採用 MIT 授權（見 LICENSE）；Novdora 網頁應用與雲同步服務端原始碼為私有維護。擴充功能安裝包請從本儲存庫 Releases 或官方商店下載。

@@ -8,7 +8,7 @@ Turn every new tab into a clean, fast page that keeps your data on-device: bookm
 
 ![Novdora workspace](https://novdora.uk/lp/media/novdora-app.webp)
 
-> This repository only publishes the product overview and the browser-extension packages for each release — **it contains source code**.
+> This repository publishes the product overview, browser-extension packages for each release, and the open-source developer tools described in [Open-source developer tools](#open-source-developer-tools). **The Novdora web app, browser-extension runtime, native apps, and cloud sync/server source code are not published here.**
 
 ## Online pages
 
@@ -86,6 +86,23 @@ Native clients on the nsh runtime share the same store, themes and cloud sync as
 | Linux | [Novdora-linux-1.2.10.tar.gz](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-linux-1.2.10.tar.gz) |
 | Android | [Novdora-android-1.2.10.apk](https://github.com/OwenGitHub1/novdora/releases/download/v1.2.10/Novdora-android-1.2.10.apk) |
 
+## Open-source developer tools
+
+This repository is the public home for Novdora's developer tooling. Everything under `packages/`, `integrations/`, `examples/`, and `openapi/` is open source under the [MIT License](LICENSE). The hosted Novdora app and REST API live at [novdora.uk](https://novdora.uk/) and are documented at [novdora.uk/api/](https://novdora.uk/api/); these packages call that API with an API key created in **Settings → API management**. They do not contain the Novdora web app or server source code.
+
+| Project | Location | Install / run |
+|---|---|---|
+| TypeScript SDK (`@novdora/sdk`) | [`packages/sdk-ts`](packages/sdk-ts/) | `npm install @novdora/sdk`; build from repo: `npx -y -p typescript@5.9.3 tsc -p packages/sdk-ts/tsconfig.json` |
+| Python SDK (`novdora`) | [`packages/sdk-python`](packages/sdk-python/) | `pip install ./packages/sdk-python` (PyPI release pending) |
+| CLI (`@novdora/cli`, bin `novdora`) | [`packages/cli`](packages/cli/) | `npx @novdora/cli --help` or `node packages/cli/bin/novdora.mjs --help` |
+| MCP server (`@novdora/mcp`, bin `novdora-mcp`) | [`packages/mcp`](packages/mcp/) | `npx -y @novdora/mcp` or `node packages/mcp/bin/novdora-mcp.mjs`; hosted Streamable HTTP endpoint: `https://auth.owenonline.uk/novdora-api/mcp` |
+| Obsidian plugin | [`integrations/obsidian`](integrations/obsidian/) | copy `integrations/obsidian/novdora/` into `<vault>/.obsidian/plugins/novdora/` or run `examples/obsidian-plugin/install.sh` |
+| Raycast script commands | [`integrations/raycast`](integrations/raycast/) | add `integrations/raycast/scripts/` in Raycast → Script Commands |
+| Runnable examples | [`examples/`](examples/) | MCP client demo, Obsidian installer, Raycast wrappers, webhook receiver + n8n workflow |
+| API specifications | [`openapi/`](openapi/) | OpenAPI 3.1 (`openapi.json`), Markdown reference (`reference.md`), Postman collection |
+
+The npm/PyPI package manifests are prepared as `@novdora/sdk`, `@novdora/cli`, `@novdora/mcp`, and `novdora`; until they are published to the registries, use the local commands above and see each package's README for usage. API keys are stored only in your environment or `~/.config/novdora/config.json`; never commit them.
+
 ## Features
 
 - **New-tab workspace**: a new tab opens Novdora directly, offline-ready; workspace search, frequent links, groups and recently-used records.
@@ -125,4 +142,4 @@ Native clients on the nsh runtime share the same store, themes and cloud sync as
 
 - Issues: [Issues](https://github.com/OwenGitHub1/novdora/issues)
 - Email: support@owenonline.uk
-- Licensing & distribution: this repository holds only the overview and the officially published extension packages; Novdora's source is maintained privately — download the packages from this repo's Releases or the official stores.
+- Licensing & distribution: the developer tools in this repository are MIT licensed (see [LICENSE](LICENSE)); the Novdora web app, browser-extension runtime, native apps, and cloud sync/server source are maintained privately. Download the extension packages from this repo's Releases or the official stores.

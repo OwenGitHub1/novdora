@@ -8,7 +8,7 @@ Verwandle jeden neuen Tab in eine aufgeräumte, schnelle Lesezeichen-Seite, die 
 
 ![Novdora-Arbeitsbereich](https://novdora.uk/lp/media/novdora-app.webp)
 
-> Dieses Repository veröffentlicht nur die Produktbeschreibung und die Erweiterungs-Pakete jeder Version — **ohne Quellcode**.
+> Dieses Repository veröffentlicht die Produktbeschreibung, die Erweiterungs-Pakete jeder Version und Open-Source-Entwicklerwerkzeuge (TypeScript-/Python-SDKs, CLI, MCP, Integrationsbeispiele und OpenAPI). Der Quellcode der Novdora-Web-App und des Synchronisierungsservers bleibt privat; siehe [Developer tools](README.md#open-source-developer-tools).
 
 ## Online-Seiten
 
@@ -125,4 +125,4 @@ Native Clients auf nsh-Runtime teilen Speicher, Themes und Cloud-Sync mit der We
 
 - Meldungen: [Issues](https://github.com/OwenGitHub1/novdora/issues)
 - E-Mail: support@owenonline.uk
-- Lizenz & Distribution: dieses Repository enthält nur die Beschreibung und die offiziellen Pakete; der Novdora-Quellcode wird privat gepflegt — lade die Pakete über Releases oder die offiziellen Stores.
+- Lizenz & Distribution: die Entwicklerwerkzeuge in diesem Repository stehen unter der MIT-Lizenz (siehe LICENSE); der Quellcode der Novdora-Web-App und des Synchronisierungsservers wird privat gepflegt — lade die Erweiterungs-Pakete über Releases oder die offiziellen Stores.

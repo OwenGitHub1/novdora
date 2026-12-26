@@ -8,7 +8,7 @@ Convierte cada nueva pestaña en una página de marcadores limpia y rápida que 
 
 ![Espacio de trabajo de Novdora](https://novdora.uk/lp/media/novdora-app.webp)
 
-> Este repositorio solo publica la descripción del producto y los paquetes de la extensión para cada versión — **no incluye código fuente**.
+> Este repositorio publica la descripción del producto, los paquetes de la extensión para cada versión y herramientas de desarrollador de código abierto (SDKs TypeScript/Python, CLI, MCP, ejemplos de integración y OpenAPI). El código fuente de la aplicación web y del servidor de sincronización de Novdora sigue siendo privado; consulta [Developer tools](README.md#open-source-developer-tools).
 
 ## Páginas en línea
 
@@ -125,4 +125,4 @@ Clientes nativos con runtime nsh que comparten almacenamiento, temas y sincroniz
 
 - Problemas: [Issues](https://github.com/OwenGitHub1/novdora/issues)
 - Correo: support@owenonline.uk
-- Licencia y distribución: este repositorio solo contiene la descripción y los paquetes oficiales; el código de Novdora se mantiene en privado — descarga los paquetes desde Releases o las tiendas oficiales.
+- Licencia y distribución: las herramientas de desarrollador de este repositorio usan la licencia MIT (ver LICENSE); el código de la aplicación web y del servidor de sincronización Novdora se mantiene en privado. Descarga los paquetes de la extensión desde Releases o las tiendas oficiales.

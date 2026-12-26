@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "novdora": {
+      "url": "https://auth.owenonline.uk/novdora-api/mcp",
+      "headers": { "Authorization": "Bearer nvm_YOUR_KEY" }
+    }
+  }
+}

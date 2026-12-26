@@ -8,7 +8,7 @@
 
 ![Novdora 工作台](https://novdora.uk/lp/media/novdora-app.webp)
 
-> 本仓库只用于发布产品说明与各版本浏览器扩展安装包，**不包含源代码**。
+> 本仓库发布产品说明、各版本浏览器扩展安装包，以及开源开发者工具（TypeScript/Python SDK、CLI、MCP、集成示例、OpenAPI）。Novdora 网页应用与云同步服务端源代码保持私有；见 [开发者工具](README.md#open-source-developer-tools)。
 
 ## 在线页面
 
@@ -125,4 +125,4 @@
 
 - 问题反馈：本仓库 [Issues](https://github.com/OwenGitHub1/novdora/issues)
 - 联系邮箱：support@owenonline.uk
-- 版权与分发：本仓库仅包含说明文档与官方发布的扩展安装包；Novdora 源代码为私有维护，发布包请从本仓库 Releases 或官方商店下载。
+- 版权与分发：本仓库的开源开发者工具采用 MIT 许可（见 LICENSE）；Novdora 网页应用与云同步服务端源代码为私有维护。扩展安装包请从本仓库 Releases 或官方商店下载。

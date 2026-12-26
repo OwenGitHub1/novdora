@@ -8,7 +8,7 @@ Transformez chaque nouvel onglet en une page de signets propre et rapide qui gar
 
 ![Espace de travail Novdora](https://novdora.uk/lp/media/novdora-app.webp)
 
-> Ce dépôt ne publie que la présentation du produit et les paquets de l'extension pour chaque version — **aucun code source**.
+> Ce dépôt publie la présentation du produit, les paquets de l'extension pour chaque version et des outils de développement open source (SDK TypeScript/Python, CLI, MCP, exemples d'intégration et OpenAPI). Le code source de l'application web et du serveur de synchronisation Novdora reste privé ; voir [Developer tools](README.md#open-source-developer-tools).
 
 ## Pages en ligne
 
@@ -125,4 +125,4 @@ Clients natifs sur runtime nsh partageant stockage, thèmes et synchro cloud ave
 
 - Problèmes : [Issues](https://github.com/OwenGitHub1/novdora/issues)
 - Courriel : support@owenonline.uk
-- Licence et distribution : ce dépôt ne contient que la présentation et les paquets officiels ; le code de Novdora est maintenu en privé — téléchargez les paquets depuis Releases ou les boutiques officielles.
+- Licence et distribution : les outils de développement de ce dépôt sont sous licence MIT (voir LICENSE) ; le code de l'application web et du serveur de synchronisation Novdora est maintenu en privé — téléchargez les paquets de l'extension depuis Releases ou les boutiques officielles.

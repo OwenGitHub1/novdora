@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novdora"
+version = "1.0.0"
+description = "Zero-dependency Python SDK for the Novdora REST API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Novdora", email = "support@owenonline.uk" }]
+keywords = ["novdora", "bookmarks", "links", "sdk", "api"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://novdora.uk/api/"
+Repository = "https://github.com/OwenGitHub1/novdora"
+Changelog = "https://github.com/OwenGitHub1/novdora/blob/main/packages/sdk-python/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+include = ["novdora*"]

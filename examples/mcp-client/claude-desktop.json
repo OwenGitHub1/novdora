@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "novdora": {
+      "command": "npx",
+      "args": ["-y", "@novdora/mcp"],
+      "env": { "NOVDORA_API_KEY": "nvm_YOUR_KEY" }
+    }
+  }
+}

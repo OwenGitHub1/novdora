@@ -1,0 +1,37 @@
+{
+  "name": "@novdora/mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for the Novdora REST API (stdio and hosted Streamable HTTP)",
+  "keywords": ["novdora", "bookmarks", "links", "mcp", "model-context-protocol"],
+  "type": "module",
+  "mcpName": "io.github.OwenGitHub1/novdora",
+  "bin": {
+    "novdora-mcp": "./bin/novdora-mcp.mjs"
+  },
+  "exports": {
+    ".": "./lib/mcp.mjs",
+    "./client": "./lib/client.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": ["bin", "lib", "README.md", "CHANGELOG.md", "LICENSE", "server.json"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "Novdora <support@owenonline.uk>",
+  "license": "MIT",
+  "homepage": "https://novdora.uk/api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OwenGitHub1/novdora.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/OwenGitHub1/novdora/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

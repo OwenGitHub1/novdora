@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Syntax check JavaScript entrypoints
+        run: |
+          for file in \
+            packages/cli/bin/novdora.mjs \
+            packages/cli/lib/api.mjs \
+            packages/cli/lib/cli.mjs \
+            packages/mcp/bin/novdora-mcp.mjs \
+            packages/mcp/lib/client.mjs \
+            packages/mcp/lib/mcp.mjs \
+            integrations/raycast/lib.mjs \
+            integrations/raycast/scripts/novdora-save.mjs \
+            integrations/raycast/scripts/novdora-search.mjs \
+            examples/mcp-client/demo.mjs \
+            examples/webhook-receiver/server.mjs; do
+            node --check "$file"
+          done
+      - name: Build TypeScript SDK
+        run: npx --yes -p typescript@5.9.3 tsc -p packages/sdk-ts/tsconfig.json
+      - name: Run Node tests
+        run: node --test tests/node/*.test.mjs
+
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Python SDK tests
+        run: python -m unittest discover -s packages/sdk-python/tests -v

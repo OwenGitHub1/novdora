@@ -1,0 +1,27 @@
+# Smithery configuration for the hosted and npm-distributed Novdora MCP server.
+# Repository: https://github.com/OwenGitHub1/novdora
+# Package: https://www.npmjs.com/package/@novdora/mcp
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - novdoraApiKey
+    properties:
+      novdoraApiKey:
+        type: string
+        title: Novdora API Key
+        description: API key from Novdora Settings -> API management (starts with nvm_).
+      novdoraApiUrl:
+        type: string
+        title: Novdora API URL
+        description: Optional REST API base URL (default https://auth.owenonline.uk/novdora-api).
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', '@novdora/mcp'],
+      env: {
+        NOVDORA_API_KEY: config.novdoraApiKey,
+        ...(config.novdoraApiUrl ? { NOVDORA_API_URL: config.novdoraApiUrl } : {}),
+      },
+    })
